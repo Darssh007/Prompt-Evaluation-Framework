@@ -1,0 +1,1719 @@
+﻿Prompt Name,Original Question,Generated Response,Relevance (0-10),Accuracy (0-10),Completeness (0-10),Clarity (0-10),Conciseness (0-10),Overall Score (0-10),Execution Time (s),Error,Mock Mode
+Basic Direct,What is photosynthesis?,"**Photosynthesis** is the process by which green plants, algae, and some bacteria convert light energy from the sun into chemical energy stored in sugars (carbohydrates). It is the foundation of most life on Earth because it creates the organic molecules and oxygen that other organisms need.
+
+---
+
+### Basic Overview
+
+| Component | Role in Photosynthesis |
+|-----------|------------------------|
+| **Light energy** | Captured by pigments (mainly chlorophyll) in the thylakoid membranes of chloroplasts. |
+| **Carbon dioxide (CO₂)** | Taken in from the atmosphere through stomata (tiny leaf pores). |
+| **Water (H₂O)** | Absorbed by roots and delivered to leaves; provides electrons and protons. |
+| **Chlorophyll** | The primary pigment that absorbs blue (~430 nm) and red (~660 nm) light, reflecting green, which is why plants look green. |
+| **Glucose (C₆H₁₂O₆)** | The main sugar produced; can be used immediately for energy or stored as starch. |
+| **Oxygen (O₂)** | By‑product released into the atmosphere. |
+
+---
+
+### The Two Main Stages
+
+1. **Light‑Dependent Reactions** (occur in the thylakoid membranes)
+   - **Photon absorption** excites electrons in chlorophyll.
+   - **Water splitting (photolysis):** H₂O → O₂ + 2H⁺ + 2e⁻.
+   - **Electron transport chain** creates a proton gradient that drives ATP synthesis (photophosphorylation).
+   - **NADP⁺ reduction:** Electrons + H⁺ + NADP⁺ → NADPH.
+   - **Outputs:** ATP, NADPH, and O₂ (released).
+
+2. **Calvin‑Benson Cycle (Light‑Independent Reactions)** (occurs in the stroma)
+   - **Carbon fixation:** CO₂ + ribulose‑1,5‑bisphosphate (RuBP) → 3‑phosphoglycerate (3‑PGA) (catalyzed by the enzyme Rubisco).
+   - **Reduction phase:** ATP and NADPH convert 3‑PGA into glyceraldehyde‑3‑phosphate (G3P).
+   - **Regeneration of RuBP:** Some G3P molecules are used to regenerate RuBP, allowing the cycle to continue.
+   - **Outputs:** G3P (which can become glucose, starch, cellulose, etc.) and ADP + NADP⁺ (recycled back to the light reactions).
+
+---
+
+### Overall Chemical Equation
+
+\[
+\boxed{6\,\text{CO}_2 + 6\,\text{H}_2\text{O} \;+\; \text{light energy} \;\longrightarrow\; \text{C}_6\text{H}_{12}\text{O}_6 \;+\; 6\,\text{O}_2}
+\]
+
+---
+
+### Why Photosynthesis Matters
+
+- **Energy source:** Provides the primary energy input for nearly all ecosystems.
+- **Oxygen production:** Supplies the",6.85,7.86,10.0,10.0,0.0,7.57,1.839,,False
+Basic Direct,Why is the sky blue?,"The blue color of the daytime sky is a result of **Rayleigh scattering**—the way Earth’s atmosphere bends and spreads sunlight.
+
+### 1. Sunlight is a mixture of colors
+Sunlight contains all visible wavelengths (red ≈ 620–750 nm, orange, yellow, green, blue ≈ 450–495 nm, indigo, violet). When you combine them, you see white light.
+
+### 2. The atmosphere isn’t empty
+The air is filled with molecules (nitrogen, oxygen, etc.) and tiny particles that are **much smaller than the wavelength of visible light**.
+
+### 3. Rayleigh scattering favors short wavelengths
+When light hits particles that are tiny compared with its wavelength, it is scattered in all directions. The scattering intensity \(I\) follows roughly
+
+\[
+I \propto \frac{1}{\lambda^{4}}
+\]
+
+where \(\lambda\) is the light’s wavelength. Because of the \(\lambda^{-4}\) dependence, **short‑wavelength light (blue and violet) is scattered many times more strongly than long‑wavelength light (red, orange).**
+
+### 4. Why we see blue, not violet
+- **Human eyes** are more sensitive to blue than to violet.
+- The upper atmosphere absorbs a good portion of violet light (especially because of ozone).
+- The combination of scattered blue light from many directions overwhelms the relatively weaker violet component.
+
+Thus, when you look away from the Sun, the dominant scattered color reaching your eyes is blue.
+
+### 5. What happens at sunrise and sunset?
+When the Sun is low on the horizon, its light must travel through **much more atmosphere** before reaching you. The longer path means:
+
+- Even more blue and violet light gets scattered out of the direct line of sight.
+- The remaining direct sunlight is enriched in longer wavelengths (red, orange, pink).
+
+That’s why the Sun and the surrounding sky near the horizon appear reddish.
+
+### 6. Quick summary
+| Phenomenon | Reason |
+|------------|--------|
+| **Blue sky (mid‑day)** | Short‑wavelength (blue) light is scattered efficiently by tiny air molecules; our eyes are most sensitive to that scattered blue light. |
+| **Red sunrise/sunset** | Sunlight passes through a longer atmospheric path, scattering away most blue light and leaving the longer red/orange wavelengths. |
+| **White clouds** | Cloud droplets are much larger than the wavelength, scattering all colors roughly equally → white. |
+
+### 7. A simple analogy
+Imagine shining a flashlight through a fog of tiny dust particles. The dust scatters the blue part of the light more than the red, so the fog looks bluish. In the atmosphere, the “dust” is just the air molecules themselves.
+
+---
+
+**Bottom line:** The sky looks blue because the atmosphere scatters short‑wavelength (blue) sunlight far more efficiently than longer wavelengths, and our eyes are tuned to perceive that scattered blue light.",9.07,8.72,10.0,10.0,0.0,8.38,1.695,,False
+Basic Direct,What causes the seasons on Earth?,"The seasons are caused primarily by **the tilt of Earth’s rotational axis** relative to its orbital plane around the Sun.
+
+### How it works
+
+| Factor | What it is | Effect on seasons |
+|--------|------------|-------------------|
+| **Axial tilt (obliquity)** | Earth’s axis is tilted about **23.5°** from the perpendicular to its orbital plane (the ecliptic). | Different parts of the planet receive sunlight at different angles throughout the year. |
+| **Orbit around the Sun** | Earth completes one orbit in ~365.25 days. | As Earth moves, the orientation of the tilt stays fixed in space, so the hemisphere that is tilted toward the Sun changes. |
+| **Sun’s apparent path** | When a hemisphere is tilted toward the Sun, the Sun appears higher in the sky and follows a longer, more direct path. | Higher solar altitude → more intense, longer‑lasting daylight → warmer temperatures (summer). |
+| **Day length** | Tilt changes the length of daylight each day. | Longer days in summer, shorter days in winter. |
+| **Solar energy per unit area** | The angle of sunlight determines how spread‑out the energy is. | Direct (near‑perpendicular) sunlight concentrates energy → heating; oblique sunlight spreads energy over a larger area → cooling. |
+
+### Seasonal cycle (Northern Hemisphere example)
+
+1. **Around June 21 (summer solstice)** – North Pole tilted toward the Sun. The Northern Hemisphere gets the most direct sunlight and longest days → summer. The Southern Hemisphere experiences winter.
+2. **Around September 22 (autumnal equinox)** – No tilt toward either pole. Day and night are roughly equal everywhere. The Northern Hemisphere begins cooling → autumn.
+3. **Around December 21 (winter solstice)** – South Pole tilted toward the Sun. The Northern Hemisphere receives the least direct sunlight and shortest days → winter. The Southern Hemisphere has summer.
+4. **Around March 20 (vernal equinox)** – Again, equal day/night, and the cycle repeats.
+
+### Common misconceptions
+
+- **Distance from the Sun:** Earth’s orbit is slightly elliptical, but the variation in distance (≈3 % between perihelion in early January and aphelion in early July) is far too small to drive the seasonal temperature differences. In fact, Earth is *closest* to the Sun during the Northern Hemisphere’s winter.
+- **“Sun moves north‑south”**: The Sun appears to move north and south in the sky because of Earth’s tilt, not because the Sun itself moves around Earth.
+
+### Summary
+
+- **Axial tilt ≈ 23.5°** → varying solar angle & day length.
+- As Earth orbits the Sun, the tilt causes each hemisphere to alternately point toward and away from the Sun.
+- This alternating exposure produces the four seasons: spring, summer, autumn (fall), and winter.",7.81,8.55,10.0,10.0,0.0,8.02,1.826,,False
+Basic Direct,What is the capital of Australia?,The capital of Australia is **Canberra**.,9.5,5.5,4.58,8.55,9.16,7.14,0.575,,False
+Basic Direct,Explain what an API is.,"**API = Application Programming Interface**
+
+An API is a set of rules, protocols, and tools that lets one piece of software talk to another. Think of it as a contract between two programs: the provider (the system that offers the API) defines *what* can be requested and *how* the request must be formatted, while the consumer (the program that uses the API) follows those rules to get a response.
+
+---
+
+## Core Concepts
+
+| Concept | What it means |
+|---------|---------------|
+| **Endpoint** | A specific URL (or address) where a request is sent, e.g., `https://api.example.com/v1/users`. |
+| **Request** | The message the consumer sends (usually HTTP methods like GET, POST, PUT, DELETE) along with optional headers, query parameters, and a body. |
+| **Response** | The data the provider returns, typically in a structured format such as JSON or XML, plus a status code (e.g., 200 OK, 404 Not Found). |
+| **Authentication/Authorization** | Mechanisms (API keys, OAuth tokens, JWTs, etc.) that verify who is calling the API and what they’re allowed to do. |
+| **Rate limiting** | Controls how many requests a client can make in a given time window to protect the service from overload. |
+| **Versioning** | A way to evolve an API without breaking existing clients (e.g., `/v1/`, `/v2/`). |
+
+---
+
+## Why APIs Matter
+
+1. **Modularity** – Different parts of a system (or different systems altogether) can be built independently and then connected via an API.
+2. **Reusability** – Once an API is written, any number of applications (web, mobile, desktop, IoT) can reuse its functionality.
+3. **Abstraction** – Consumers don’t need to know *how* something works internally; they only need to know *what* they can ask for and *what* they’ll get back.
+4. **Integration** – APIs enable disparate services (e.g., payment gateways, weather data, social media) to work together seamlessly.
+
+---
+
+## Types of APIs
+
+| Type | Typical Use‑Case | Example |
+|------|------------------|---------|
+| **Web/HTTP APIs** | Expose services over the internet using HTTP/HTTPS. | RESTful APIs (e.g., GitHub API), GraphQL APIs (e.g., Shopify GraphQL). |
+| **Library/Framework APIs** | Provide functions/classes for developers to call within the same process. | Java Standard Library, TensorFlow Python API. |
+| **Operating‑system APIs** | Allow applications to interact with OS services. | Windows Win32 API, POSIX API on Unix/Linux. |
+| **Hardware APIs** | Control or retrieve data from physical devices. | USB device drivers, Arduino libraries. |
+| **Internal (private) APIs** | Used within an organization to connect microservices. | gRPC services inside a microservice architecture. |
+| **Public (open) APIs** | Exposed to external developers for third‑party integration.",7.29,7.8,10.0,10.0,0.0,7.66,1.725,,False
+Basic Direct,What is the difference between a list and a tuple in Python?,"**Short answer**
+
+- **List** – mutable, written with square brackets `[]`, can be changed (add, remove, reorder items).  
+- **Tuple** – immutable, written with parentheses `()` (or just commas), cannot be changed after creation.
+
+---
+
+## Detailed comparison
+
+| Feature | List | Tuple |
+|---------|------|-------|
+| **Mutability** | **Mutable** – you can modify, append, delete, or reorder elements. | **Immutable** – once created, its contents cannot be changed. |
+| **Syntax** | `my_list = [1, 2, 3]` | `my_tuple = (1, 2, 3)` (or `my_tuple = 1, 2, 3`) |
+| **Typical use case** | Collections of items that may need to change during program execution (e.g., building up a result, storing a dynamic sequence). | Fixed collections of items that should stay constant (e.g., coordinates, records, keys for dictionaries). |
+| **Performance** | Slightly slower for creation and iteration because of the extra bookkeeping for mutability. | Faster to create and iterate; smaller memory footprint. |
+| **Methods available** | Many mutating methods: `append`, `extend`, `insert`, `remove`, `pop`, `clear`, `sort`, `reverse`, plus non‑mutating ones like `count`, `index`. | Only non‑mutating methods: `count`, `index`. No `append`, `remove`, etc. |
+| **Hashability** | Not hashable → cannot be used as dictionary keys or set elements. | Hashable **if** all its elements are hashable → can be used as dict keys or set elements. |
+| **Slicing** | Returns a **new list** (still mutable). | Returns a **new tuple** (still immutable). |
+| **Copying** | `list_copy = my_list[:]` creates a shallow copy; you can also use `list(my_list)` or `my_list.copy()`. | `tuple_copy = my_tuple[:]` (or just `my_tuple`) – copying is cheap because tuples are immutable. |
+| **Memory usage** | Slightly larger because each list holds a dynamic array plus extra overhead for resizing. | Smaller because the size is fixed and no extra capacity is needed. |
+
+---
+
+## Code examples
+
+### Creating and modifying a list
+
+```python
+# Create a list
+fruits = ['apple', 'banana', 'cherry']
+
+# Add an element
+fruits.append('date')          # ['apple', 'banana', 'cherry', 'date']
+
+# Change an element
+fruits[1] = 'blueberry'        # ['apple', 'blueberry', 'cherry', 'date']
+
+# Remove an element
+fruits.remove('cherry')        # ['apple', 'blueberry', 'date']
+```
+
+### Creating a tuple (immutable)
+
+```python
+# Create a tuple
+point = (10, 20)
+
+# Trying to modify it raises an error
+# point[0] =",7.7,7.98,10.0,10.0,0.0,7.82,1.983,,False
+Basic Direct,How does a vaccine work?,"**In short:** A vaccine trains your immune system to recognize and fight a specific pathogen (virus, bacterium, or toxin) without you having to get the disease first. It does this by presenting a harmless piece or version of the pathogen to the body, prompting the immune system to mount a response and create “memory” cells that can respond quickly if the real pathogen ever shows up.
+
+---
+
+## 1. The Basics of the Immune System
+
+| Component | Role in infection | What a vaccine targets |
+|-----------|-------------------|------------------------|
+| **Innate immunity** (e.g., skin, mucus, phagocytes) | First‑line, non‑specific defense; buys time | Not directly “trained” by most vaccines, but can be boosted by certain vaccine platforms (e.g., live‑attenuated) |
+| **Adaptive immunity** | Specific, slower response that improves with exposure | **B cells** → produce antibodies that neutralize pathogens<br>**T cells** → kill infected cells (CD8⁺) and help B cells (CD4⁺) |
+| **Immunological memory** | Long‑lasting “record” of past infections | Memory B cells → rapid antibody production<br>Memory T cells → quick cellular response |
+
+A vaccine’s goal is to create that memory without causing disease.
+
+---
+
+## 2. How a Vaccine Triggers the Immune Response
+
+1. **Antigen presentation**  
+   - The vaccine delivers an *antigen* (a protein, sugar, or other molecule that the immune system can recognize) into the body.  
+   - Antigen‑presenting cells (APCs) such as dendritic cells capture the antigen, process it, and display fragments on their surface with MHC molecules.
+
+2. **Activation of T cells**  
+   - **CD4⁺ helper T cells** recognize the antigen‑MHC‑II complex, become activated, and release cytokines that help B cells and CD8⁺ T cells.  
+   - **CD8⁺ cytotoxic T cells** (if the antigen is presented on MHC‑I, typical for intracellular antigens) become primed to kill cells infected with the real pathogen later.
+
+3. **Activation of B cells**  
+   - B cells that bind the antigen (often with help from CD4⁺ T cells) differentiate into:
+     - **Plasma cells** → secrete large amounts of specific antibodies that can neutralize the pathogen.
+     - **Memory B cells** → persist for years (sometimes a lifetime) and can quickly produce antibodies upon re‑exposure.
+
+4. **Formation of memory**  
+   - Both memory B and T cells circulate or reside in tissues, ready to launch a rapid, robust response if the actual pathogen invades.
+
+---
+
+## 3. Types of Vaccines and What They Contain
+
+| Vaccine Type | What It Contains | How It Works | Typical Use Cases |
+|--------------|------------------|--------------|-------------------|
+| **Live‑attenuated** | Weakened (but still replicating) whole pathogen | Replicates briefly, mimicking natural infection → strong, long‑lasting immunity",6.92,7.37,10.0,10.0,0.0,7.44,1.98,,False
+Basic Direct,What is machine learning?,"**Machine learning (ML)** is a subfield of artificial intelligence (AI) that focuses on building systems that can learn from data, identify patterns, and make decisions or predictions without being explicitly programmed for each specific task.
+
+### Core Idea
+- **Learning from data:** Instead of writing hard‑coded rules, you feed a computer algorithm a set of examples (the *training data*). The algorithm discovers relationships within that data and creates a *model* that can generalize to new, unseen inputs.
+
+### How It Works (High‑level steps)
+1. **Collect data** – Gather labeled (e.g., images with tags) or unlabeled (e.g., raw sensor readings) examples.
+2. **Preprocess** – Clean, normalize, and possibly transform the data into a suitable format.
+3. **Choose a model/algorithm** – Linear regression, decision trees, neural networks, etc.
+4. **Train** – Adjust the model’s internal parameters (weights, thresholds) to minimize error on the training data.
+5. **Validate/Evaluate** – Test the model on separate data to assess performance and avoid overfitting.
+6. **Deploy** – Use the trained model to make predictions or decisions on new data.
+7. **Monitor & Update** – Continuously collect new data and retrain as needed.
+
+### Main Categories of Machine Learning
+
+| Category | What it does | Typical algorithms | Example applications |
+|----------|--------------|--------------------|----------------------|
+| **Supervised learning** | Learns a mapping from inputs to known outputs (labels). | Linear regression, logistic regression, support vector machines, random forests, neural networks. | Spam detection, image classification, house‑price prediction. |
+| **Unsupervised learning** | Finds structure in data without explicit labels. | K‑means clustering, hierarchical clustering, principal component analysis (PCA), autoencoders. | Customer segmentation, anomaly detection, dimensionality reduction for visualization. |
+| **Semi‑supervised learning** | Uses a small amount of labeled data plus a large amount of unlabeled data. | Variants of supervised algorithms that incorporate unlabeled data (e.g., label propagation). | Medical image analysis where labeling is expensive. |
+| **Reinforcement learning** | Learns by interacting with an environment and receiving reward signals. | Q‑learning, Deep Q‑Networks (DQN), policy gradients, Proximal Policy Optimization (PPO). | Game playing (AlphaGo), robotics, autonomous driving. |
+| **Self‑supervised learning** | Generates its own supervisory signal from raw data (often used in NLP and vision). | Contrastive learning, masked language modeling (BERT). | Language models, representation learning for images. |
+
+### Common Types of Models
+
+- **Linear models** – Simple, interpretable; assume a linear relationship.
+- **Tree‑based models** – Decision trees, random forests, gradient‑boosted trees (XGBoost, LightGBM); handle non‑linearities and mixed data types well.
+- **Neural networks** – Layers of interconnected “neurons”; excel at high‑dimensional data (images, audio, text). Deep learning is a subset using many layers.
+-",8.24,8.18,10.0,9.55,0.0,7.95,1.993,,False
+Basic Direct,What is the boiling point of water at sea level in Celsius?,"At sea level, water boils at **100 °C** (212 °F).",9.64,8.11,10.0,10.0,10.0,9.34,0.397,,False
+Basic Direct,What is inflation in economics?,"**Inflation** is the sustained increase in the overall price level of goods and services in an economy over time. When the general price level rises, each unit of currency buys fewer goods and services, so inflation reflects a decline in the purchasing power of money.
+
+---
+
+## 1. How Inflation Is Measured  
+
+| Measure | Description | Typical Frequency |
+|---------|-------------|-------------------|
+| **Consumer Price Index (CPI)** | Tracks the price changes of a “basket” of goods and services purchased by typical households. | Monthly (U.S.), quarterly (many countries) |
+| **Producer Price Index (PPI)** | Measures price changes at the wholesale/producer level. | Monthly |
+| **GDP Deflator** | Ratio of nominal GDP to real GDP; reflects price changes for all domestically‑produced goods and services. | Quarterly |
+| **Core Inflation** | CPI or PCE inflation excluding volatile food and energy prices. | Monthly/quarterly |
+| **Personal Consumption Expenditures (PCE) Price Index** | Preferred by the U.S. Federal Reserve; broader coverage than CPI. | Monthly |
+
+The **annual inflation rate** is usually expressed as the percentage change in one of these indexes from the same month (or quarter) a year earlier.
+
+---
+
+## 2. Main Causes (The “Drivers” of Inflation)
+
+| Category | Mechanism | Example |
+|----------|-----------|---------|
+| **Demand‑pull inflation** | Aggregate demand (AD) outpaces aggregate supply (AS). When consumers, businesses, and government spend more than the economy can produce, prices rise. | A booming housing market pushes up home prices. |
+| **Cost‑push inflation** | Production costs increase (wages, raw materials, energy), and firms pass those higher costs onto consumers. | A sharp rise in oil prices raises transportation and manufacturing costs. |
+| **Built‑in (wage‑price) inflation** | Expectations of future inflation cause workers to demand higher wages; higher wages raise costs, leading to higher prices—a feedback loop. | Strong labor unions negotiate wage hikes anticipating higher living costs. |
+| **Monetary inflation** | Growth of the money supply faster than real output. According to the quantity theory of money (MV = PY), more money chasing the same amount of goods pushes prices up. | Central bank expands the monetary base through quantitative easing. |
+| **Supply‑side shocks** | Sudden disruptions to supply (natural disasters, geopolitical events) reduce output, raising prices. | A pandemic‑induced shortage of semiconductor chips raises electronics prices. |
+
+In practice, inflation often results from a combination of these factors.
+
+---
+
+## 3. Types of Inflation
+
+| Type | Typical Inflation Rate | Characteristics |
+|------|------------------------|-----------------|
+| **Creeping (or mild) inflation** | 1‑3 % per year | Generally considered normal; can encourage spending and investment. |
+| **Walking inflation** | 3‑10 % per year | Starts to erode purchasing power; may prompt tighter monetary policy. |
+| **Galloping inflation** | 10‑100 % per year | Causes significant economic distortion",8.61,8.65,10.0,10.0,0.0,8.25,2.049,,False
+Basic Direct,What is a SQL primary key?,"**SQL Primary Key – Quick Overview**
+
+A **primary key** is a special column (or a set of columns) in a relational database table that uniquely identifies each row in that table. Think of it as the “ID badge” for every record.
+
+---
+
+## Key Characteristics
+
+| Property | What It Means |
+|----------|---------------|
+| **Uniqueness** | No two rows can have the same primary‑key value. |
+| **Non‑NULL** | Every primary‑key column must contain a value; `NULL` is not allowed. |
+| **Immutable (recommended)** | The value should never change once assigned, because other tables may reference it. |
+| **Single per table** | A table can have only **one** primary key, but that key can be composed of multiple columns (a *composite* key). |
+| **Automatically indexed** | Most DBMSs (MySQL, PostgreSQL, SQL Server, Oracle, etc.) create a unique index on the primary‑key column(s) to speed up lookups. |
+
+---
+
+## Why It Matters
+
+1. **Data Integrity** – Guarantees each record is distinct.
+2. **Relationships** – Serves as the target for foreign‑key references, enabling joins between tables.
+3. **Performance** – The underlying unique index makes searches, updates, and deletes fast.
+4. **Logical Design** – Helps model real‑world entities (e.g., a `Customer` table’s `CustomerID`).
+
+---
+
+## Common Ways to Define a Primary Key
+
+### 1. Single‑column integer (auto‑increment/identity)
+
+```sql
+-- MySQL
+CREATE TABLE users (
+    user_id INT AUTO_INCREMENT,
+    username VARCHAR(50) NOT NULL,
+    email    VARCHAR(100) NOT NULL,
+    PRIMARY KEY (user_id)
+);
+```
+
+```sql
+-- PostgreSQL
+CREATE TABLE users (
+    user_id SERIAL PRIMARY KEY,
+    username VARCHAR(50) NOT NULL,
+    email    VARCHAR(100) NOT NULL
+);
+```
+
+```sql
+-- SQL Server
+CREATE TABLE users (
+    user_id INT IDENTITY(1,1) PRIMARY KEY,
+    username NVARCHAR(50) NOT NULL,
+    email    NVARCHAR(100) NOT NULL
+);
+```
+
+### 2. Composite primary key (multiple columns)
+
+```sql
+CREATE TABLE order_items (
+    order_id   INT NOT NULL,
+    product_id INT NOT NULL,
+    quantity   INT NOT NULL,
+    PRIMARY KEY (order_id, product_id)   -- both together must be unique
+);
+```
+
+### 3. Natural key (using an existing business value)
+
+```sql
+CREATE TABLE countries (
+    iso_code CHAR(2) PRIMARY KEY,   -- e.g., 'US', 'FR'
+    name    VARCHAR(100) NOT NULL
+);
+```
+
+> **Caution:** Natural keys can change (e.g., a product code might be re‑assigned), which can break foreign‑key relationships. Surrogate keys (artificial IDs) are often safer for large, evolving systems.
+
+---
+
+## Best Practices & Tips
+
+| Recommendation | Reason |
+|----------------|--------|
+| **Use a surrogate key",9.51,9.02,10.0,9.5,0.0,8.51,2.206,,False
+Basic Direct,How do airplanes stay in the air?,"Airplanes stay aloft because the forces acting on them are balanced in a way that produces **lift**—an upward force that counters the weight of the aircraft—while **thrust** overcomes drag so the plane can move forward.  
+Below is a step‑by‑step breakdown of the physics and engineering that make this possible.
+
+---
+
+## 1. The Four Main Aerodynamic Forces
+
+| Force | Direction | What it does |
+|-------|-----------|--------------|
+| **Lift** | Upward (perpendicular to the oncoming airflow) | Counters the aircraft’s weight. |
+| **Weight** | Downward (due to gravity) | Pulls the aircraft toward the Earth. |
+| **Thrust** | Forward (along the aircraft’s longitudinal axis) | Overcomes drag and keeps the plane moving. |
+| **Drag** | Backward (opposite the direction of motion) | Resists forward motion. |
+
+For steady, level flight the forces balance:
+
+- **Lift = Weight**
+- **Thrust = Drag**
+
+---
+
+## 2. How Lift Is Generated
+
+### a. Wing Shape (Airfoil)
+
+A typical wing cross‑section (airfoil) is **asymmetrical**:
+
+- The **upper surface** is curved and longer.
+- The **lower surface** is flatter and shorter.
+
+This shape causes the air to travel faster over the top than underneath.
+
+### b. Bernoulli’s Principle (Pressure Difference)
+
+- **Bernoulli’s equation** tells us that where a fluid (air) moves faster, its static pressure is lower.
+- Faster airflow over the top → lower pressure.
+- Slower airflow below → higher pressure.
+- The pressure difference creates an **upward net force**—lift.
+
+### c. Newton’s Third Law (Action–Reaction)
+
+- As the wing deflects air **downward**, the air exerts an equal and opposite **upward** force on the wing.
+- This “downwash” contributes to lift, especially at higher angles of attack.
+
+Both explanations are valid; lift results from a combination of pressure differences and the momentum change of the air.
+
+### d. Angle of Attack (AoA)
+
+- **Angle of attack** is the angle between the wing’s chord line (an imaginary straight line from leading to trailing edge) and the oncoming airflow.
+- Increasing AoA up to a point increases lift because it redirects more air downward.
+- Beyond a critical AoA (≈ 15–20° for most wings) the flow separates, causing a **stall**—lift drops sharply.
+
+### e. Lift Equation (Quantitative View)
+
+\[
+L = \tfrac{1}{2}\,\rho\,V^{2}\,S\,C_{L}
+\]
+
+- \(L\) = lift force (N)  
+- \(\rho\) = air density (kg/m³) – lower at high altitude.  
+- \(V\) = true airspeed relative to the wing (m/s).  
+- \(S\) = wing planform area (m²).  
+- \(C_{L}\",7.71,8.83,10.0,10.0,0.0,8.08,2.187,,False
+Basic Direct,What is the greenhouse effect?,"The **greenhouse effect** is a natural process that warms Earth’s surface and lower atmosphere. It works like this:
+
+1. **Solar radiation reaches Earth**  
+   - The Sun emits short‑wave energy (visible light, ultraviolet, and some infrared).  
+   - About 30 % of this incoming energy is reflected back to space by clouds, atmospheric particles, and bright surfaces (like ice and snow).  
+   - The remaining ~70 % is absorbed by the land, oceans, and atmosphere, heating the planet.
+
+2. **Earth re‑emits energy as infrared (long‑wave) radiation**  
+   - The warmed surface and lower atmosphere radiate heat back toward space as infrared radiation.
+
+3. **Greenhouse gases (GHGs) trap some of that infrared radiation**  
+   - Molecules such as water vapor (H₂O), carbon dioxide (CO₂), methane (CH₄), nitrous oxide (N₂O), and ozone (O₃) are transparent to most incoming short‑wave sunlight but absorb and re‑emit infrared radiation.  
+   - When they absorb infrared photons, they vibrate and then re‑emit the energy in all directions—some back toward the surface, some upward.
+
+4. **Resulting warming**  
+   - The downward‑directed infrared radiation adds extra heat to the surface and lower atmosphere, raising temperatures above what they would be if the atmosphere were completely transparent to infrared radiation.  
+   - This “blanket” effect keeps Earth’s average surface temperature around **15 °C (59 °F)**, whereas without it, the planet would average about **‑18 °C (0 °F)**—far too cold for most current life forms.
+
+### Why It Matters
+
+- **Natural vs. enhanced greenhouse effect**  
+  - The natural greenhouse effect is essential for life.  
+  - Human activities (burning fossil fuels, deforestation, industrial processes) have increased concentrations of GHGs, especially CO₂, CH₄, and N₂O, strengthening the greenhouse effect. This **enhanced greenhouse effect** leads to global warming and climate change.
+
+- **Feedbacks**  
+  - Some processes amplify warming (positive feedback), e.g., warmer air holds more water vapor, which is itself a potent greenhouse gas.  
+  - Others can dampen warming (negative feedback), e.g., increased cloud cover reflecting more sunlight, though the net effect of many feedbacks is still a subject of active research.
+
+### Key Take‑aways
+
+| Component | Role in the Greenhouse Effect |
+|-----------|------------------------------|
+| **Sunlight (short‑wave)** | Provides energy that reaches Earth’s surface. |
+| **Surface & lower atmosphere** | Absorb sunlight, warm up, and emit infrared radiation. |
+| **Greenhouse gases** | Absorb and re‑emit infrared radiation, trapping heat. |
+| **Outgoing infrared** | Some escapes to space; the rest is redirected back, warming the planet. |
+
+Understanding the greenhouse effect is fundamental to grasping why rising GHG concentrations are linked to climate change, sea‑level rise, extreme weather, and many other environmental impacts.",8.98,7.83,10.0,10.0,0.0,8.09,1.908,,False
+Basic Direct,What does DNS do on the internet?,"**DNS (Domain Name System) is the phone‑book of the Internet.**  
+
+### What it does
+1. **Translates human‑readable names into IP addresses**  
+   - When you type `www.example.com` into a browser, DNS looks up the corresponding numeric IP address (e.g., `93.184.216.34`) that computers use to route traffic.
+2. **Enables other services beyond simple host lookup**  
+   - It can store mail‑server locations (MX records), service discovery (SRV records), security keys (DNSSEC), and more.
+
+### How it works (simplified flow)
+
+| Step | Action | Who’s involved |
+|------|--------|----------------|
+| 1 | **You request a name** (e.g., `www.example.com`) | Your computer (client) |
+| 2 | **Resolver checks local cache** | OS or browser cache |
+| 3 | **Query the recursive resolver** (usually your ISP or a public DNS like Google 8.8.8.8) | Your device → recursive resolver |
+| 4 | **Resolver checks its own cache**; if missing, it starts a hierarchical lookup: | |
+|   a | **Root name servers** (.) → tell which **TLD servers** (.com, .org, .net, …) | Root → resolver |
+|   b | **TLD name servers** (e.g., `com`) → tell which **authoritative servers** hold `example.com` | TLD → resolver |
+|   c | **Authoritative name server** for `example.com` → returns the final **A/AAAA record** (IP address) | Authoritative → resolver |
+| 5 | **Resolver returns the answer** to your computer, which caches it for future use. | Resolver → client |
+
+### Key Concepts
+
+- **Records** – DNS stores different types of data:
+  - `A` (IPv4 address) / `AAAA` (IPv6 address)
+  - `CNAME` (canonical name/alias)
+  - `MX` (mail exchange)
+  - `TXT` (arbitrary text, often used for verification or SPF/DKIM)
+  - `NS` (name‑server delegation)
+  - `SRV` (service location), etc.
+- **Hierarchy** – The DNS namespace is a tree:
+  - Root → Top‑Level Domains (TLDs) → Second‑level domains → subdomains.
+- **Caching** – To reduce latency and load, each DNS response includes a **TTL (time‑to‑live)** value that tells resolvers how long they may keep the record cached.
+- **Redundancy & Load‑Balancing** – Multiple authoritative servers can serve the same zone; DNS can return several IPs (round‑robin) or use geo‑based responses.
+- **Security** –  
+  - **DNSSEC** adds cryptographic signatures to verify that responses haven’t been tampered with.  
+  - **DoH (DNS over HTTPS)** and **DoT (DNS over TLS)**",7.31,7.04,10.0,10.0,0.0,7.44,1.791,,False
+Basic Direct,Why do we need sleep?,"**Sleep isn’t a luxury—it’s a biological necessity.**  
+Across virtually every animal that has a brain, sleep (or a sleep‑like state) is observed, and experiments that deprive organisms of sleep lead to rapid, severe dysfunction and even death. Below is a concise but comprehensive overview of why we need sleep, organized by the major systems and processes that depend on it.
+
+---
+
+## 1. Brain‑level functions
+
+| Function | What Happens During Sleep | Why It Matters |
+|----------|---------------------------|----------------|
+| **Memory consolidation** | During slow‑wave sleep (SWS, deep NREM) the hippocampus “replays” recent experiences, transferring them to long‑term storage in the neocortex. REM sleep refines emotional memories and integrates them with existing knowledge. | Without this replay, learning is fragmented; you forget facts, skills, and emotional lessons. |
+| **Synaptic homeostasis** | The **Synaptic Homeostasis Hypothesis** (Tononi & Cirelli, 2003) proposes that waking activity strengthens synapses, and sleep globally down‑scales them, preserving energy and space while keeping the most important connections. | Prevents runaway excitation, saves metabolic energy, and maintains signal‑to‑noise ratios for future learning. |
+| **Brain “clean‑up”** | The glymphatic system—CSF flowing along perivascular spaces—becomes far more active during SWS, flushing out metabolic waste (e.g., β‑amyloid, tau, lactate). | Accumulation of these proteins is linked to neurodegenerative diseases (Alzheimer’s, Parkinson’s). |
+| **Neurotransmitter balance** | Levels of neuromodulators such as norepinephrine, serotonin, and dopamine drop dramatically in REM, while acetylcholine rises. This reset regulates mood, attention, and reward processing. | Dysregulation contributes to mood disorders, addiction, and impulsivity. |
+| **Neural plasticity & development** | In infants and children, REM sleep occupies a larger fraction of total sleep, supporting rapid brain growth and circuit formation. | Sleep deprivation in early life impairs cognitive development and can have lasting behavioral effects. |
+
+---
+
+## 2. Metabolic and endocrine regulation
+
+| Process | Sleep‑related change | Consequence of loss |
+|---------|----------------------|---------------------|
+| **Glucose metabolism** | Slow‑wave sleep improves insulin sensitivity; growth hormone (GH) peaks during early SWS, promoting glycogen storage. | Chronic short sleep raises risk of type‑2 diabetes, obesity, and metabolic syndrome. |
+| **Appetite hormones** | **Leptin** (satiety) rises, **ghrelin** (hunger) falls during adequate sleep. | Sleep restriction → ↓ leptin, ↑ ghrelin → increased appetite, especially for high‑calorie foods. |
+| **Energy expenditure** | Basal metabolic rate drops ~5–10 % during sleep, conserving calories. | Fragmented sleep can increase nighttime cortisol, raising energy expenditure and stress. |
+| **Thermoregulation** | Core body",8.66,5.81,10.0,9.35,0.0,7.31,3.104,,False
+Concise Answer,What is photosynthesis?,"Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy, using carbon dioxide and water to produce glucose and releasing oxygen as a by‑product.",8.35,10.0,10.0,7.33,10.0,9.19,0.578,,False
+Concise Answer,Why is the sky blue?,"The sky appears blue because molecules in the atmosphere scatter shorter (blue) wavelengths of sunlight more efficiently than longer (red) wavelengths, a process known as Rayleigh scattering.",9.93,9.0,10.0,8.29,10.0,9.43,1.42,,False
+Concise Answer,What causes the seasons on Earth?,"The seasons result from Earth’s axial tilt (≈23.5°); as Earth orbits the Sun, different hemispheres receive sunlight at varying angles and durations, producing seasonal temperature changes.",8.25,6.67,7.0,8.05,10.0,7.67,0.584,,False
+Concise Answer,What is the capital of Australia?,Canberra is the capital of Australia.,9.5,5.5,4.58,8.55,9.16,7.14,0.698,,False
+Concise Answer,Explain what an API is.,An API (Application Programming Interface) is a set of defined rules and protocols that allows different software applications to communicate and request services or data from each other.,6.59,8.55,10.0,6.87,10.0,8.24,0.393,,False
+Concise Answer,What is the difference between a list and a tuple in Python?,"A list is mutable—its elements can be added, removed, or changed—while a tuple is immutable, meaning its contents cannot be altered after creation. Consequently, tuples are generally faster and can be used as dictionary keys, whereas lists cannot.",6.68,7.73,10.0,8.84,10.0,8.31,1.31,,False
+Concise Answer,How does a vaccine work?,"A vaccine introduces a harmless component of a pathogen (or a blueprint for it) to stimulate the immune system to produce antibodies and memory cells, so that future exposure to the real pathogen triggers a rapid, protective response.",4.2,4.42,7.0,6.33,10.0,5.73,0.595,,False
+Concise Answer,What is machine learning?,Machine learning is a subset of artificial intelligence that enables computers to automatically learn patterns and make predictions or decisions from data without being explicitly programmed.,9.23,9.89,10.0,6.39,10.0,9.23,0.595,,False
+Concise Answer,What is the boiling point of water at sea level in Celsius?,The boiling point of water at sea level is 100 °C.,9.27,7.38,10.0,10.0,10.0,9.03,1.927,,False
+Concise Answer,What is inflation in economics?,"Inflation is the sustained increase in the overall price level of goods and services in an economy, which erodes the purchasing power of money. It is typically measured by indices such as the Consumer Price Index (CPI).",6.34,7.52,10.0,9.39,10.0,8.25,1.62,,False
+Concise Answer,What is a SQL primary key?,A SQL primary key is a column (or set of columns) that uniquely identifies each row in a table and cannot contain NULL values. It enforces uniqueness and serves as the main identifier for relational integrity.,9.35,9.8,10.0,9.29,10.0,9.67,1.925,,False
+Concise Answer,How do airplanes stay in the air?,"Airplanes stay aloft because their wings generate lift: the wing’s shape and angle cause faster airflow over the top than underneath, creating lower pressure above and higher pressure below, which lifts the plane while thrust from the engines overcomes drag.",8.18,9.44,10.0,6.93,10.0,8.92,0.91,,False
+Concise Answer,What is the greenhouse effect?,"The greenhouse effect is the process by which atmospheric gases (like CO₂, water vapor, and methane) absorb and re‑emit infrared radiation, warming Earth’s surface. Human‑driven increases in these gases amplify the effect, leading to additional global warming.",8.53,5.46,10.0,9.16,10.0,8.14,1.763,,False
+Concise Answer,What does DNS do on the internet?,"DNS translates human‑readable domain names into IP addresses, allowing devices to locate and connect to the appropriate servers on the internet. It also provides a hierarchical, distributed naming system for managing those mappings.",7.45,6.45,10.0,7.89,10.0,7.98,1.774,,False
+Concise Answer,Why do we need sleep?,"Sleep restores brain and body functions by clearing metabolic waste, consolidating memories, and repairing tissues, while also regulating hormones and immune responses essential for health.",5.62,4.71,7.0,6.5,10.0,6.19,1.864,,False
+Step-by-Step Explainer,What is photosynthesis?,"**Photosynthesis – Step‑by‑Step Explanation**
+
+1. **Definition**  
+   - Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy from the sun into chemical energy stored in sugars (glucose).  
+
+2. **Why It Matters**  
+   - It produces the food (organic carbon) that fuels most life on Earth.  
+   - It releases oxygen (O₂) as a by‑product, which is essential for aerobic organisms, including humans.  
+
+3. **Overall Chemical Equation**  
+   \[
+   6\,\text{CO}_2 \;+\; 6\,\text{H}_2\text{O} \;+\; \text{light energy}
+   \;\xrightarrow{\text{chlorophyll}}\;
+   C_6\text{H}_{12}\text{O}_6 \;+\; 6\,\text{O}_2
+   \]  
+   - **Reactants:** carbon dioxide (CO₂) from the air, water (H₂O) from the soil, and sunlight.  
+   - **Products:** glucose (C₆H₁₂O₆) and oxygen (O₂).  
+
+4. **Where It Happens**  
+   - Inside the **chloroplasts** of plant cells.  
+   - Chloroplasts contain the pigment **chlorophyll**, which captures light energy.  
+
+5. **Two Main Stages**  
+   - **A. Light‑Dependent Reactions (the “light reactions”)**  
+     1. **Location:** Thylakoid membranes of the chloroplast.  
+     2. **Key steps:**  
+        - Chlorophyll absorbs photons (light particles).  
+        - Energy excites electrons, which travel through an **electron transport chain**.  
+        - Water molecules are split (photolysis) → releasing O₂, protons (H⁺), and electrons.  
+        - The flow of electrons creates a proton gradient that powers **ATP synthase**, producing ATP (the cell’s energy currency).  
+        - NADP⁺ picks up electrons and a proton to become **NADPH** (a high‑energy electron carrier).  
+     3. **Outputs:** ATP, NADPH, and O₂ (released to the atmosphere).  
+
+   - **B. Light‑Independent Reactions (the Calvin Cycle or “dark reactions”)**  
+     1. **Location:** Stroma (fluid space) of the chloroplast.  
+     2. **Key steps (three phases):**  
+        - **Carbon Fixation:** CO₂ combines with a five‑carbon sugar called **ribulose‑1,5‑bisphosphate (RuBP)**, catalyzed by the enzyme **Rubisco**, forming a six‑carbon intermediate that quickly splits into two three‑carbon molecules (3‑phosph",6.71,8.26,10.0,10.0,0.0,7.66,4.314,,False
+Step-by-Step Explainer,Why is the sky blue?,"**Why the sky appears blue – step‑by‑step explanation**
+
+1. **Sunlight is a mixture of all colors**  
+   - The Sun emits light that contains every visible wavelength (red, orange, yellow, green, blue, indigo, violet).  
+   - When all these colors are combined, they look white to our eyes.
+
+2. **The atmosphere is filled with tiny particles**  
+   - The air above us isn’t empty; it contains molecules of nitrogen, oxygen, and a few other gases, plus tiny dust and water droplets.  
+   - These particles are *much* smaller than the wavelength of visible light (a few nanometers vs. hundreds of nanometers).
+
+3. **Light interacts with these tiny particles – Rayleigh scattering**  
+   - When light hits particles that are far smaller than its wavelength, it is scattered in all directions.  
+   - This scattering process is called **Rayleigh scattering** (named after Lord Rayleigh, who described it in the 19th century).
+
+4. **Scattering depends on wavelength**  
+   - Rayleigh scattering is much stronger for short‑wavelength light than for long‑wavelength light.  
+   - The intensity of scattered light varies roughly as **1 / λ⁴** (λ = wavelength).  
+   - Consequently, blue light (λ ≈ 450 nm) is scattered about **10 times** more than red light (λ ≈ 650 nm).
+
+5. **Blue light is sent toward every direction**  
+   - As sunlight passes through the atmosphere, the abundant blue photons are scattered sideways and upward.  
+   - This scattered blue light reaches our eyes from all parts of the sky, not just from the Sun’s direct path.
+
+6. **Our eyes perceive the scattered light as the color of the sky**  
+   - The human eye is most sensitive to green‑blue wavelengths, and the sky’s scattered light is dominated by blue because it is scattered the most.  
+   - The small amount of violet that is also scattered is mostly ignored: our eyes are less sensitive to violet, and some of it is absorbed by the upper atmosphere.
+
+7. **Why the sky isn’t violet**  
+   - Even though violet light (λ ≈ 380 nm) is scattered even more strongly than blue, two factors keep the sky looking blue:  
+     a) **Eye sensitivity** – the cones for violet are far fewer than those for blue.  
+     b) **Atmospheric absorption** – ozone absorbs a portion of the violet/ultraviolet light before it can be scattered back to us.
+
+8. **What happens at sunrise and sunset?**  
+   - When the Sun is low on the horizon, its light must travel through a much thicker layer of atmosphere.  
+   - The short‑wavelength blue and violet light get scattered out of the direct line of sight long before the light reaches you, leaving the longer‑wavelength reds and oranges to dominate the sky’s color.  
+   - That’s why the sky can appear red,",8.61,7.78,10.0,10.0,0.0,7.99,3.826,,False
+Step-by-Step Explainer,What causes the seasons on Earth?,"**Why Earth Has Seasons – A Step‑by‑Step Explanation**
+
+1. **Earth’s axis is tilted**  
+   - The imaginary line that the Earth spins around (its rotational axis) is not straight up‑and‑down relative to its orbit.  
+   - It is tilted about **23.5°** (≈ 24°) away from the perpendicular to the plane of its orbit around the Sun.
+
+2. **Earth revolves around the Sun once a year**  
+   - While the Earth makes one complete orbit (≈ 365.25 days), the direction of its tilt stays pointed toward the same spot in space (roughly toward the star Polaris).  
+   - This means that, during different parts of the orbit, different hemispheres are tilted toward or away from the Sun.
+
+3. **Tilt changes the angle of sunlight that reaches a region**  
+   - When a hemisphere is tilted **toward** the Sun, sunlight strikes that part of Earth at a **steeper (more direct) angle**.  
+   - A steeper angle concentrates the Sun’s energy over a smaller surface area, making it warmer.
+
+4. **Tilt changes the length of daylight**  
+   - The same tilt also makes the Sun stay **above the horizon longer** each day in the hemisphere that is tilted toward the Sun.  
+   - More daylight hours → more time for the surface to absorb solar energy → higher temperatures.
+
+5. **Resulting seasonal pattern**  
+   - **Summer** in a hemisphere occurs when that hemisphere is tilted toward the Sun (direct sunlight + long days).  
+   - **Winter** occurs when that hemisphere is tilted away from the Sun (sunlight hits at a shallow angle + short days).  
+   - **Spring and autumn (fall)** happen during the transition periods when the tilt is such that neither hemisphere is strongly toward or away from the Sun; day length and solar angle are intermediate.
+
+6. **Both hemispheres experience opposite seasons**  
+   - Because the tilt is fixed, when the Northern Hemisphere enjoys summer, the Southern Hemisphere is experiencing winter, and vice‑versa.  
+   - During the equinoxes (around March 21 and September 23), the tilt is sideways relative to the Sun, so both hemispheres receive roughly equal daylight and the Sun is directly over the equator.
+
+7. **Why distance from the Sun isn’t the main cause**  
+   - Earth’s orbit is slightly elliptical, but the variation in distance (≈ 3 % difference) is far too small to produce the temperature swings we call seasons.  
+   - The **tilt** is the dominant factor; even if Earth were at the same distance from the Sun all year, seasons would still occur because of the tilt.
+
+8. **Key take‑away**  
+   - **Seasons are caused by the combination of Earth’s axial tilt and its yearly orbit around the Sun**, which together change how directly sunlight hits a region and how long the Sun stays above the horizon each day.  
+
+Feel free to ask for clarification on any of these points!",8.04,9.37,10.0,10.0,0.0,8.32,6.079,,False
+Step-by-Step Explainer,What is the capital of Australia?,"**Step‑by‑step explanation of the answer**
+
+1. **Identify the country in question**  
+   - The question asks for the capital of **Australia**, a sovereign nation in the Southern Hemisphere.
+
+2. **Recall what a “capital city” means**  
+   - A capital is the city where a country’s central government is located (parliament, executive offices, official residences, etc.).
+
+3. **Know the major Australian cities**  
+   - Australia’s most internationally famous cities are Sydney, Melbourne, Brisbane, Perth, and Adelaide.  
+   - However, the largest or most famous city is **not always** the capital (e.g., New York vs. Washington, D.C. in the USA).
+
+4. **Check the official seat of the Australian federal government**  
+   - The Australian Parliament House, the Prime Minister’s official residence (The Lodge), and most federal departments are situated in **Canberra**.
+
+5. **Historical background (optional but helpful)**  
+   - In the early 20th century, there was rivalry between Sydney and Melbourne to be the capital.  
+   - To resolve this, a compromise location was chosen: a purpose‑built city in the Australian Capital Territory (ACT).  
+   - The city was named **Canberra**, derived from an Indigenous word meaning “meeting place,” and officially became the capital in 1913.
+
+6. **Confirm the answer**  
+   - Therefore, the capital city of Australia is **Canberra**.
+
+**Answer:** The capital of Australia is **Canberra**.",9.26,8.52,10.0,10.0,0.0,8.37,6.115,,False
+Step-by-Step Explainer,Explain what an API is.,"**What an API Is – Explained Step‑by‑Step**
+
+1. **Definition of the Acronym**  
+   - **API** stands for **Application Programming Interface**.  
+   - It is a set of rules, protocols, and tools that allows one piece of software to talk to another.
+
+2. **Why APIs Exist**  
+   - Software systems are built from many separate components (e.g., a mobile app, a web server, a database).  
+   - APIs provide a **standardized way** for these components to exchange data and request services without needing to know each other’s internal workings.
+
+3. **Key Parts of an API**  
+   - **Endpoints (or methods):** Specific URLs or function names that you call, such as `GET /users` or `createOrder()`.  
+   - **Requests:** The information you send to the API (e.g., parameters, headers, body).  
+   - **Responses:** The data the API returns (often in JSON or XML format).  
+   - **Documentation:** A guide that describes how to use each endpoint, what parameters are required, and what responses look like.
+
+4. **How an API Works – A Simple Analogy**  
+   - Think of a **restaurant menu**:  
+     1. The menu lists dishes (the API’s endpoints).  
+     2. You (the client) place an order by telling the waiter what you want (the request).  
+     3. The kitchen (the server) prepares the dish and the waiter brings it back to you (the response).  
+   - You don’t need to know how the kitchen cooks; you just follow the menu.
+
+5. **Types of APIs**  
+   - **Web APIs / HTTP APIs:** Communicate over the internet using HTTP/HTTPS (e.g., REST, GraphQL).  
+   - **Library/Framework APIs:** Functions and classes exposed by a programming library (e.g., the Java Standard Library).  
+   - **Operating‑system APIs:** System calls that let programs interact with the OS (e.g., Windows API).  
+   - **Hardware APIs:** Interfaces to control hardware devices (e.g., camera APIs on smartphones).
+
+6. **Common API Design Styles**  
+   - **REST (Representational State Transfer):** Uses standard HTTP verbs (GET, POST, PUT, DELETE) and resources identified by URLs.  
+   - **SOAP (Simple Object Access Protocol):** XML‑based protocol with a strict envelope structure.  
+   - **GraphQL:** Allows clients to request exactly the data they need, using a single endpoint.  
+   - **gRPC:** Uses Protocol Buffers for high‑performance, binary communication.
+
+7. **Authentication & Security**  
+   - APIs often require proof that the caller is allowed to use them. Common methods include:  
+     - **API keys** (simple token strings).  
+     - **OAuth / Bearer tokens** (more secure, token‑based flow).  
+     - **TLS/SSL** encryption to protect data in transit.
+
+8. **Versioning**  
+   - As APIs evolve, new features or breaking changes may be introduced.  
+   - Versioning (e.g., `/",7.3,7.42,10.0,10.0,0.0,7.55,4.583,,False
+Step-by-Step Explainer,What is the difference between a list and a tuple in Python?,"**Understanding the difference between a `list` and a `tuple` in Python – step‑by‑step**
+
+1. **Both are *sequence* types**  
+   - They store an ordered collection of items.  
+   - You can access elements by index (`my_seq[0]`), slice them (`my_seq[1:3]`), and iterate over them with a `for` loop.
+
+2. **Syntax – how you write them**  
+   - **List**: written with square brackets `[]`  
+     ```python
+     my_list = [1, 2, 3]
+     ```  
+   - **Tuple**: written with parentheses `()` (or just commas)  
+     ```python
+     my_tuple = (1, 2, 3)      # most common form
+     # or
+     my_tuple = 1, 2, 3        # parentheses are optional
+     ```
+
+3. **Mutability – can you change the contents?**  
+   - **List = mutable** – you can add, remove, or modify elements after creation.  
+     ```python
+     my_list.append(4)      # [1, 2, 3, 4]
+     my_list[0] = 10        # [10, 2, 3, 4]
+     ```
+   - **Tuple = immutable** – once created, its items cannot be changed, added, or removed.  
+     ```python
+     my_tuple[0] = 10   # ❌ raises TypeError
+     ```
+
+4. **Why immutability matters**  
+   - **Safety** – a tuple guarantees that the data won’t be altered accidentally, which is useful for fixed collections (e.g., coordinates, days of the week).  
+   - **Hashability** – because a tuple’s contents cannot change, a tuple containing only hashable objects can itself be used as a key in a dictionary or stored in a `set`. Lists cannot be used as dictionary keys.
+
+5. **Performance differences**  
+   - **Memory** – tuples are slightly smaller because they don’t need extra space for dynamic resizing.  
+   - **Speed** – creating and iterating over a tuple is a bit faster than a list, especially when the collection is large and never needs to change.
+
+6. **Available methods**  
+   - **List methods** (many because they are mutable):  
+     `append()`, `extend()`, `insert()`, `remove()`, `pop()`, `clear()`, `sort()`, `reverse()`, `copy()`, etc.  
+   - **Tuple methods** (few because they are immutable):  
+     `count()` – count occurrences of a value.  
+     `index()` – find the first index of a value.
+
+7. **Typical use‑cases**  
+   - **Use a list when** you need a collection that will grow, shrink, or be reordered during the",9.16,8.32,10.0,10.0,0.0,8.29,5.083,,False
+Step-by-Step Explainer,How does a vaccine work?,"**How a vaccine works – step‑by‑step**
+
+1. **Identify the target pathogen**  
+   Scientists study the virus or bacterium that causes disease and pick a part of it (often a protein on its surface) that the immune system can recognize.
+
+2. **Create a harmless version of that part**  
+   - **Inactivated/killed**: the whole microbe is killed so it can’t cause disease.  
+   - **Live‑attenuated**: the microbe is weakened so it can’t cause serious illness.  
+   - **Subunit/protein**: only a specific protein or sugar piece is made.  
+   - **mRNA or viral‑vector**: instructions (mRNA) or a harmless carrier virus tell our cells to produce the target protein themselves.
+
+3. **Formulate the vaccine**  
+   The antigen (the harmless piece) is mixed with **adjuvants** (substances that boost the immune response) and placed in a sterile solution that can be injected or given nasally/orally.
+
+4. **Administration**  
+   The vaccine is delivered into the body (usually by injection). The antigen reaches the **immune system** in the muscle, skin, or mucosal tissue.
+
+5. **Antigen presentation**  
+   - **Antigen‑presenting cells (APCs)** such as dendritic cells capture the antigen.  
+   - APCs process the antigen and display fragments on their surface using **MHC molecules**.
+
+6. **Activation of T cells**  
+   - **Helper T cells (CD4⁺)** recognize the antigen‑MHC complex and become activated.  
+   - They release signaling molecules (cytokines) that coordinate the immune response.
+
+7. **Activation of B cells**  
+   - B cells that have bound the same antigen (via surface antibodies) receive help from activated helper T cells.  
+   - They differentiate into **plasma cells**, which start producing large amounts of **specific antibodies** against the pathogen.
+
+8. **Formation of memory cells**  
+   - Some activated B cells become **memory B cells**; some T cells become **memory T cells**.  
+   - These cells persist for years (or a lifetime) and “remember” the pathogen’s signature.
+
+9. **Rapid response on future exposure**  
+   If the real pathogen later enters the body, memory B and T cells recognize it instantly:  
+   - **Memory B cells** quickly produce high‑affinity antibodies that neutralize the pathogen.  
+   - **Memory T cells** help destroy infected cells and support B‑cell activity.
+
+10. **Protection (immunity)**  
+    The swift, targeted immune attack prevents the pathogen from establishing infection or reduces disease severity dramatically. This is why a vaccinated person is protected without ever having suffered the illness.
+
+---
+
+**Key Takeaway:** A vaccine safely trains the immune system to recognize a specific pathogen, creates long‑lasting memory cells, and equips the body to fight the real infection quickly and effectively—without the person having to experience the disease first.",6.44,7.29,10.0,10.0,0.0,7.3,5.904,,False
+Step-by-Step Explainer,What is machine learning?,"**Machine learning (ML) – a step‑by‑step explanation**
+
+1. **What the term means**  
+   - *Machine learning* is a branch of artificial intelligence (AI) that gives computers the ability to **learn from data** and improve their performance on a task **without being explicitly programmed** for every possible situation.
+
+2. **Why we need it**  
+   - Traditional programs follow fixed rules written by humans.  
+   - In many real‑world problems (e.g., recognizing faces, translating languages, predicting stock prices) the rules are too complex or unknown.  
+   - ML lets the system **discover patterns** from examples and then **apply** those patterns to new, unseen data.
+
+3. **Core idea: learning from examples**  
+   - **Training data**: a collection of examples (inputs) paired with the correct answers (outputs).  
+   - **Model**: a mathematical structure (e.g., a set of equations, a neural network) that can map inputs to outputs.  
+   - **Learning algorithm**: a procedure that adjusts the model’s parameters so that its predictions match the training data as closely as possible.
+
+4. **Typical workflow**  
+
+   1. **Define the problem** – classification (labeling), regression (predicting a number), clustering (grouping), etc.  
+   2. **Collect data** – gather a representative dataset; clean and preprocess it (remove errors, normalize values).  
+   3. **Split the data** – usually into *training* set (to teach the model) and *validation/test* set (to evaluate performance).  
+   4. **Choose a model** – simple linear regression, decision tree, support‑vector machine, deep neural network, etc., depending on the problem size and complexity.  
+   5. **Train the model** – run the learning algorithm on the training data; the model “learns” by minimizing a loss (error) function.  
+   6. **Validate / tune** – test the model on the validation set, adjust hyper‑parameters (e.g., learning rate, number of layers) to improve accuracy and avoid overfitting.  
+   7. **Test the final model** – evaluate on a separate test set to estimate how it will perform on real, unseen data.  
+   8. **Deploy** – integrate the trained model into an application (e.g., a recommendation engine, a voice assistant).  
+   9. **Monitor & update** – collect new data, retrain periodically to keep performance up‑to‑date.
+
+5. **Key concepts you’ll hear**  
+
+   - **Features**: measurable properties of the input data (e.g., pixel intensity, word frequency).  
+   - **Labels/targets**: the correct output the model should predict (e.g., “cat” vs. “dog”).  
+   - **Loss function**: a numeric measure of how far the model’s predictions are from the",7.4,7.51,10.0,10.0,0.0,7.6,6.219,,False
+Step-by-Step Explainer,What is the boiling point of water at sea level in Celsius?,"**Step‑by‑step explanation**
+
+1. **Understand what “boiling point” means**  
+   - The boiling point of a liquid is the temperature at which its vapor pressure equals the surrounding atmospheric pressure. At this temperature the liquid turns into vapor throughout the whole volume, not just at the surface.
+
+2. **Identify the reference conditions**  
+   - Scientists define a standard set of conditions called *standard atmospheric pressure* (also known as “sea‑level pressure”).  
+   - This pressure is **101.325 kilopascals (kPa)**, which is the average pressure exerted by the weight of the atmosphere at sea level on Earth.
+
+3. **Know the relationship between water’s vapor pressure and temperature**  
+   - As water is heated, its vapor pressure rises. When the vapor pressure reaches 101.325 kPa, water begins to boil.
+
+4. **Look up the temperature at which water’s vapor pressure equals 101.325 kPa**  
+   - Experimental measurements (and the International Temperature Scale) show that water’s vapor pressure reaches 101.325 kPa at **100 °C**.
+
+5. **State the answer**  
+   - Therefore, **the boiling point of water at sea level (standard atmospheric pressure) is 100 °C**.
+
+6. **Extra note (optional)**  
+   - If the pressure changes (e.g., at higher altitudes where pressure is lower), the boiling point will be lower than 100 °C. Conversely, in a pressure cooker where the pressure is higher, water boils at a temperature above 100 °C. This illustrates why the boiling point is not a fixed value for all conditions—it depends on the surrounding pressure.",8.43,8.75,10.0,10.0,0.0,8.23,5.601,,False
+Step-by-Step Explainer,What is inflation in economics?,"**Inflation – A Step‑by‑Step Explanation**
+
+1. **Definition**  
+   - Inflation is the sustained increase in the overall price level of goods and services in an economy over time.  
+   - When inflation occurs, each unit of currency buys fewer items than before (i.e., the purchasing power of money falls).
+
+2. **How It Is Measured**  
+   - **Price Indices**: Economists use indexes such as the Consumer Price Index (CPI) or the Producer Price Index (PPI) to track changes in prices.  
+   - **Rate Calculation**: The inflation rate is the percentage change in the chosen price index from one period (usually a year) to the next.  
+     \[
+     \text{Inflation Rate} = \frac{\text{Index}_{\text{t}} - \text{Index}_{\text{t‑1}}}{\text{Index}_{\text{t‑1}}} \times 100\%
+     \]
+
+3. **Main Causes (The “Drivers” of Inflation)**  
+   - **Demand‑Pull Inflation**: When aggregate demand outpaces aggregate supply, buyers compete for limited goods, pushing prices up.  
+   - **Cost‑Push Inflation**: Rising production costs (e.g., wages, raw materials, energy) force firms to raise selling prices.  
+   - **Built‑In (Expectations) Inflation**: If workers expect higher future inflation, they demand higher wages; firms then raise prices, creating a self‑fulfilling cycle.  
+   - **Monetary Factors**: An increase in the money supply (e.g., through central‑bank policies) can dilute the value of each currency unit, leading to higher prices.
+
+4. **Types of Inflation**  
+   - **Creeping (Low) Inflation**: 1‑3 % per year – generally considered normal and manageable.  
+   - **Walking (Moderate) Inflation**: 3‑10 % per year – can start to erode purchasing power noticeably.  
+   - **Galloping (High) Inflation**: >10 % per year – can cause economic instability.  
+   - **Hyperinflation**: Extremely rapid price rises (often >50 % per month); the currency may become virtually worthless.
+
+5. **Effects on the Economy**  
+   - **Purchasing Power**: Money buys less, hurting consumers, especially those on fixed incomes.  
+   - **Interest Rates**: Lenders demand higher nominal rates to compensate for expected loss of purchasing power; borrowers pay more.  
+   - **Redistribution**: Debtors may benefit (paying back with cheaper dollars) while savers lose (real value of savings declines).  
+   - **Menu Costs**: Firms incur costs updating prices constantly.  
+   - **Shoe‑Leather Costs**: People may hold less cash and make more trips to the bank to avoid holding devalued money.
+
+6. **How Policymakers Respond**  
+   - **Monetary Policy**: Central banks (",8.22,8.36,10.0,10.0,0.0,8.06,5.001,,False
+Step-by-Step Explainer,What is a SQL primary key?,"**SQL Primary Key – Step‑by‑Step Explanation**
+
+1. **Definition**  
+   - A **primary key** is a column (or a set of columns) in a table that uniquely identifies each row in that table.  
+   - It is a *constraint* that the database enforces automatically.
+
+2. **Key Characteristics**  
+   - **Uniqueness** – No two rows can have the same primary‑key value.  
+   - **Not‑NULL** – Every primary‑key column must contain a value; `NULL` is not allowed.  
+   - **Immutability (recommended)** – The value should not change over time because other tables may reference it.
+
+3. **Why It Matters**  
+   - **Data integrity** – Guarantees that each record can be distinguished from all others.  
+   - **Referential integrity** – Other tables can create **foreign key** relationships that point to the primary key, ensuring consistent links between tables.  
+   - **Performance** – Most DBMS automatically create a **unique index** (often a clustered index) on the primary key, speeding up look‑ups, joins, and sorting.
+
+4. **How to Declare a Primary Key**  
+   - **During table creation**  
+     ```sql
+     CREATE TABLE Employees (
+         EmployeeID INT NOT NULL,
+         FirstName VARCHAR(50),
+         LastName  VARCHAR(50),
+         PRIMARY KEY (EmployeeID)   -- single‑column primary key
+     );
+     ```
+   - **After the table exists**  
+     ```sql
+     ALTER TABLE Employees
+     ADD CONSTRAINT PK_Employees PRIMARY KEY (EmployeeID);
+     ```
+
+5. **Single‑Column vs. Composite Primary Keys**  
+   - **Single‑column** – One column alone uniquely identifies rows (as above).  
+   - **Composite (multi‑column)** – Two or more columns together form a unique identifier. Example:  
+     ```sql
+     CREATE TABLE OrderDetails (
+         OrderID   INT NOT NULL,
+         ProductID INT NOT NULL,
+         Quantity  INT,
+         PRIMARY KEY (OrderID, ProductID)   -- composite key
+     );
+     ```
+   - In a composite key, the combination of values must be unique, even if individual columns can repeat.
+
+6. **Auto‑Increment / Identity Columns (Common for Primary Keys)**  
+   - Many databases let you define a numeric primary key that automatically generates a new value for each inserted row.  
+   - **SQL Server**: `INT IDENTITY(1,1) PRIMARY KEY`  
+   - **MySQL**: `INT AUTO_INCREMENT PRIMARY KEY`  
+   - **PostgreSQL**: `SERIAL PRIMARY KEY` or `GENERATED ALWAYS AS IDENTITY`  
+
+7. **Underlying Index**  
+   - When you declare a primary key, the DBMS creates a **unique index** on that column(s).  
+   - In many systems (e.g.,",9.77,9.53,10.0,10.0,0.0,8.8,6.221,,False
+Step-by-Step Explainer,How do airplanes stay in the air?,"**How an Airplane Stays in the Air – Step‑by‑Step Explanation**
+
+1. **The Engine Produces Thrust**  
+   - The airplane’s engines (propellers or jet turbines) push air backward.  
+   - By Newton’s 3rd law (“for every action there is an equal and opposite reaction”), the airplane is pushed forward.  
+   - This forward force is called **thrust** and it overcomes the resisting force called **drag**.
+
+2. **Air Moves Over and Under the Wings**  
+   - As the airplane moves forward, air flows around the wing.  
+   - A wing is shaped with a **curved upper surface** and a **flatter lower surface** (an airfoil).  
+
+3. **Creating a Pressure Difference (Lift)**  
+   - **Bernoulli’s principle**: Faster‑moving air has lower pressure.  
+   - Because the upper surface is curved, the air on top must travel a longer path in the same time, so it speeds up, creating **lower pressure** above the wing.  
+   - The air under the wing moves more slowly, so the pressure there stays **higher**.  
+   - The pressure difference (high below, low above) pushes the wing upward. This upward force is called **lift**.
+
+4. **Angle of Attack Enhances Lift**  
+   - The **angle of attack** is the tilt of the wing relative to the oncoming airflow.  
+   - A small positive angle makes the wing “bite” the air, increasing the amount of air deflected downward, which in turn increases lift (Newton’s 3rd law: pushing air down pushes the wing up).  
+   - Too large an angle can cause the airflow to separate, leading to a stall (loss of lift).
+
+5. **Balancing Forces – Steady Flight**  
+   - For level, steady flight:  
+     - **Lift = Weight** (the airplane’s mass times gravity).  
+     - **Thrust = Drag** (the aerodynamic resistance).  
+   - When these pairs of forces are equal, the airplane neither climbs nor descends and moves forward at a constant speed.
+
+6. **Control Surfaces Adjust Lift and Direction**  
+   - **Ailerons** (on the wing tips) roll the plane left or right.  
+   - **Elevators** (on the tail) pitch the nose up or down, changing the angle of attack and thus lift.  
+   - **Rudder** (vertical tail) yaws the nose left or right, helping turn the aircraft.  
+   - By moving these surfaces, the pilot can change the distribution of lift and steer the airplane.
+
+7. **Maintaining Sufficient Airspeed**  
+   - Lift depends on airspeed, wing area, air density, and angle of attack (the lift equation:",7.43,8.45,10.0,10.0,0.0,7.89,6.116,,False
+Step-by-Step Explainer,What is the greenhouse effect?,"**The Greenhouse Effect – Explained Step by Step**
+
+1. **Sunlight Reaches Earth**  
+   - The Sun emits energy in the form of short‑wave radiation (visible light, ultraviolet, and some infrared).  
+   - This radiation travels through space and reaches the Earth’s atmosphere and surface.
+
+2. **Earth’s Surface Absorbs the Energy**  
+   - Land, oceans, and vegetation absorb most of the incoming short‑wave radiation, warming up in the process.  
+   - The warmed surface then re‑emits this energy as long‑wave infrared radiation (heat).
+
+3. **Atmospheric Gases Interact with Infrared Radiation**  
+   - Certain gases in the atmosphere—primarily water vapor (H₂O), carbon dioxide (CO₂), methane (CH₄), nitrous oxide (N₂O), and ozone (O₃)—are called **greenhouse gases**.  
+   - These gases are transparent to incoming short‑wave sunlight but can absorb and re‑emit the outgoing long‑wave infrared radiation.
+
+4. **Absorption and Re‑Emission of Heat**  
+   - When a greenhouse gas molecule absorbs infrared radiation, its energy level rises.  
+   - The molecule quickly re‑emits the energy in all directions: some back toward space, but a significant portion back down toward Earth’s surface.
+
+5. **Warming the Lower Atmosphere and Surface**  
+   - The infrared radiation that is sent back down adds extra heat to the surface and the lower atmosphere.  
+   - This “trapped” heat raises the average temperature of the planet above what it would be if the heat escaped directly to space.
+
+6. **Establishing a New Energy Balance**  
+   - The Earth system seeks a balance: the amount of solar energy absorbed must equal the amount of infrared energy radiated back to space.  
+   - Greenhouse gases shift this balance, so the surface must warm until it radiates enough infrared energy to compensate for the trapped portion.
+
+7. **Natural vs. Enhanced Greenhouse Effect**  
+   - **Natural greenhouse effect**: Without it, Earth’s average temperature would be about ‑18 °C (0 °F) instead of the current ~15 °C (59 °F), making the planet too cold for most life.  
+   - **Enhanced greenhouse effect**: Human activities (burning fossil fuels, deforestation, agriculture) increase concentrations of greenhouse gases, strengthening the effect and leading to additional warming (global climate change).
+
+8. **Consequences of an Enhanced Effect**  
+   - Higher global average temperatures.  
+   - Changes in weather patterns, more extreme events (heatwaves, storms).  
+   - Melting ice caps, rising sea levels, shifts in ecosystems.
+
+9. **Why It’s Called “Greenhouse”**  
+   - The process is analogous to a glass greenhouse: sunlight passes through the glass, warms the interior, and the glass traps some of the infrared heat, keeping the inside warmer than the outside.",8.61,7.93,10.0,10.0,0.0,8.03,4.991,,False
+Step-by-Step Explainer,What does DNS do on the internet?,"**What DNS (Domain Name System) does on the Internet – Step‑by‑Step Explanation**
+
+1. **Translates Human‑Friendly Names to IP Addresses**  
+   - When you type a web address like `www.example.com`, DNS converts that readable name into a numeric IP address (e.g., `93.184.216.34`) that computers use to locate each other on the network.
+
+2. **Acts Like a Global Phone Book**  
+   - Think of DNS as the Internet’s phone directory: the “name” is the person’s name, and the “IP address” is the phone number. DNS lets devices find the correct “number” for any given “name.”
+
+3. **Uses a Hierarchical Structure**  
+   - DNS is organized in a tree‑like hierarchy:
+     - **Root servers** (the top level) know where to find the top‑level domain (TLD) servers (`.com`, `.org`, `.uk`, etc.).
+     - **TLD servers** know where to find the authoritative servers for each domain under that TLD.
+     - **Authoritative name servers** hold the actual records for a specific domain (e.g., `example.com`).
+
+4. **Performs a Recursive Lookup (when you’re a client)**  
+   - Your computer (or resolver) asks a **recursive resolver** (often provided by your ISP or a public DNS service) to find the IP address.
+   - The resolver then:
+     1. Queries a root server → gets the address of the appropriate TLD server.
+     2. Queries the TLD server → gets the address of the domain’s authoritative server.
+     3. Queries the authoritative server → receives the final IP address.
+   - The resolver returns that IP address to your computer.
+
+5. **Caches Results to Speed Up Future Queries**  
+   - After a resolver obtains an answer, it stores (caches) the result for a period defined by the **TTL (Time‑to‑Live)** value in the DNS record.
+   - Subsequent requests for the same name can be answered instantly from the cache, reducing latency and load on the DNS hierarchy.
+
+6. **Supports Different Types of Records**  
+   - DNS isn’t just about A (IPv4) and AAAA (IPv6) records. It also handles:
+     - **CNAME** – aliasing one name to another.
+     - **MX** – mail exchange servers for email routing.
+     - **TXT** – arbitrary text (often used for verification, SPF, DKIM).
+     - **NS** – name‑server records that delegate authority.
+     - **SRV**, **PTR**, and many others, each serving a specific purpose.
+
+7. **Enables Load Balancing and Failover**  
+   - By returning multiple IP addresses (or using DNS‑based load‑balancing techniques), DNS can distribute traffic across several servers, improving performance and reliability.
+
+8. **Provides a Mechanism for Updating Services Without Changing IPs**  
+   - If a website moves to a new server, the",7.71,7.43,10.0,10.0,0.0,7.66,6.02,,False
+Step-by-Step Explainer,Why do we need sleep?,"**Why We Need Sleep – A Step‑by‑Step Explanation**
+
+Below is a numbered list that walks through the main reasons why sleep is essential for every human being. Each point builds on the previous one, so you can see how the different functions of sleep fit together to keep our bodies and brains healthy.
+
+---
+
+1. **Restores Energy Stores**
+   - *What happens:* While we’re awake, our cells use glucose (sugar) for fuel and produce waste products.
+   - *During sleep:* The body lowers its overall energy demand, allowing ATP (the cell’s “energy currency”) levels to be replenished.
+   - *Why it matters:* Re‑charging energy stores lets us stay alert, think clearly, and perform physical tasks the next day.
+
+2. **Repairs and Rebuilds Tissues**
+   - *What happens:* Physical activity, UV exposure, and normal cellular wear cause tiny damage to muscles, skin, and internal organs.
+   - *During sleep:* Growth hormone (especially during deep, slow‑wave sleep) spikes, stimulating protein synthesis and tissue repair.
+   - *Why it matters:* This is why athletes and people who exercise heavily feel better after a good night’s sleep.
+
+3. **Cleans the Brain – “Garbage Removal”**
+   - *What happens:* Throughout the day, metabolic waste (including the protein β‑amyloid, linked to Alzheimer’s disease) accumulates in the spaces between brain cells.
+   - *During sleep:* The glymphatic system—a network of channels that flushes fluid through the brain—becomes far more active, washing away this waste.
+   - *Why it matters:* Efficient waste clearance protects brain health and reduces the risk of neurodegenerative disorders.
+
+4. **Consolidates Memories and Learns**
+   - *What happens:* While awake we encode experiences as fragile, short‑term memories.
+   - *During sleep:* Different sleep stages (especially REM sleep and slow‑wave sleep) replay and reorganize these memories, moving important ones into long‑term storage.
+   - *Why it matters:* Sleep improves learning, problem‑solving, and creativity. Skipping sleep makes it harder to remember what you studied or experienced.
+
+5. **Regulates Mood and Emotional Health**
+   - *What happens:* Sleep influences the balance of neurotransmitters (serotonin, dopamine, norepinephrine) that control mood.
+   - *During sleep:* The brain processes emotional experiences, reducing the intensity of negative feelings and strengthening positive ones.
+   - *Why it matters:* Chronic sleep deprivation is linked to irritability, anxiety, depression, and poorer stress coping.
+
+6. **Supports the Immune System**
+   - *What happens:* Immune cells (like T‑cells and cytokines) need time to proliferate and coordinate responses.
+   - *During sleep:* Production of protective cytokines rises, and the body’s “surveillance” against infections improves.
+   - *Why it matters:* Well‑",8.7,6.4,10.0,10.0,0.0,7.59,6.08,,False
+Expert Persona,What is photosynthesis?,"## Photosynthesis – A Clear, Structured Overview  
+
+### 1. What is photosynthesis?  
+Photosynthesis is the **process by which green plants, algae, and many bacteria capture sunlight and turn it into chemical energy**. In doing so they convert carbon dioxide (CO₂) from the air and water (H₂O) from the soil into sugars (mainly glucose) and release oxygen (O₂) as a by‑product.  
+
+> **Simple equation** (for most plants)  
+> \[
+> 6\,\text{CO}_2 \;+\; 6\,\text{H}_2\text{O} \;\xrightarrow{\text{light}}\; \text{C}_6\text{H}_{12}\text{O}_6 \;+\; 6\,\text{O}_2
+> \]  
+
+- **CO₂** = carbon dioxide (from the air)  
+- **H₂O** = water (taken up by roots)  
+- **C₆H₁₂O₆** = glucose, a sugar that stores energy  
+- **O₂** = oxygen, released into the atmosphere  
+
+Thus, photosynthesis is essentially **light‑driven “food making”** that also supplies the oxygen we breathe.
+
+---
+
+### 2. Why does it matter?  
+
+| Aspect | Why it’s important |
+|--------|-------------------|
+| **Energy flow** | It is the **primary entry point of solar energy into the biosphere**. All other organisms (animals, fungi, most microbes) ultimately depend on the organic molecules produced by photosynthesis. |
+| **Atmospheric composition** | The O₂ we inhale is a direct product of photosynthesis; without it, aerobic life could not exist. |
+| **Carbon cycle** | Photosynthesis removes CO₂ from the atmosphere, helping to regulate Earth’s climate. |
+| **Food production** | Crops (wheat, rice, maize, etc.) are photosynthetic organisms; their yields determine human food security. |
+| **Industrial uses** | Understanding the process underpins bio‑fuel research, carbon‑capture technologies, and the design of artificial photosynthetic systems. |
+
+---
+
+### 3. Where does it happen? – The chloroplast  
+
+| Structure | Role in photosynthesis |
+|-----------|------------------------|
+| **Chloroplast** | Organelles in plant cells that house the photosynthetic machinery. |
+| **Thylakoid membranes** | Flattened sacs stacked into *grana*; contain pigments",8.82,8.33,10.0,10.0,0.0,8.2,5.924,,False
+Expert Persona,Why is the sky blue?,"**Why the Sky Looks Blue – A Structured Explanation for the Curious Reader**
+
+---
+
+## 1. The Short Answer
+The sky is blue because the tiny molecules and particles in Earth’s atmosphere scatter sunlight. Short‑wavelength (blue‑violet) light is scattered far more efficiently than long‑wavelength (red‑orange) light, and our eyes are most sensitive to the blue part of that scattered light.
+
+---
+
+## 2. Light, Colour, and the Sun
+
+| Concept | What it means | Why it matters for the sky |
+|---------|---------------|----------------------------|
+| **Sunlight** | A mixture of all visible wavelengths (≈ 400 nm – 700 nm) plus infrared and ultraviolet. | The Sun emits white light, which contains blue, green, red, etc. |
+| **Colour perception** | Human eyes have three types of cone cells (S‑, M‑, L‑cones) that respond most strongly to short (≈ 420 nm), medium (≈ 540 nm) and long (≈ 560 nm) wavelengths. | The brain interprets the relative stimulation of these cones as colour. |
+| **Atmospheric transmission** | Light must travel through the atmosphere before reaching our eyes. | The atmosphere can change the direction and intensity of different wavelengths. |
+
+---
+
+## 3. Scattering – The Core Physical Process
+
+### 3.1 What is scattering?
+When a photon (a packet of light) meets a particle that is much smaller than its wavelength, it can be **deflected** from its original path. The photon’s energy (its colour) stays the same, but its direction changes.
+
+### 3.2 Rayleigh scattering
+- **Named after Lord Rayleigh**, who described it in the 19th century.
+- Applies when the scattering particle’s size **≪** the light’s wavelength (air molecules, N₂, O₂, etc.).
+- The **intensity** of scattered light varies as **1/λ⁴** (inverse fourth power of wavelength).  
+  \[
+  I_{\text{scattered}} \propto \frac{1}{\lambda^{4}}
+  \]
+- Consequence: **Blue light (λ≈450 nm) is scattered ~10 times more than red light (λ≈650 nm).**
+
+### 3.3 Mie scattering (for completeness)
+- Happens with larger particles (dust, water droplets, aerosols) whose size is comparable to the wavelength.
+- Has a weaker wavelength dependence, giving a whitish or grayish appearance (e.g., clouds, haze).
+
+---
+
+## 4",7.7,7.94,10.0,10.0,0.0,7.81,7.037,,False
+Expert Persona,What causes the seasons on Earth?,"**The Seasons – Why the Weather Changes Over the Year**
+
+---
+
+### 1. The big picture in one sentence  
+**Seasons are caused mainly by Earth’s axis being tilted ≈ 23.5° away from the line perpendicular to its orbital plane.**  
+Because of that tilt, different parts of the planet receive sunlight at different angles and for different lengths of time as Earth travels around the Sun.
+
+---
+
+## 2. Key ingredients you need to know
+
+| Concept | What it means | Why it matters for seasons |
+|---------|---------------|----------------------------|
+| **Earth’s orbit** | Earth circles the Sun once every 365.25 days in a slightly elliptical (almost circular) path. | The distance change (≈ 3 % between perihelion and aphelion) is *small* and does **not** drive the main seasonal pattern. |
+| **Axial tilt (obliquity)** | The imaginary line through Earth’s North and South Poles is tilted about 23.5° relative to the plane of the orbit (the ecliptic). | Determines how high the Sun appears in the sky and how long daylight lasts at any latitude on any given day. |
+| **Solar declination** | The latitude on Earth where the Sun is directly overhead at noon. It moves between +23.5° (June solstice) and –23.5° (December solstice). | Controls the seasonal shift of the “thermal belt” that moves north‑south over the year. |
+| **Day length (photoperiod)** | The number of daylight hours per 24‑hour day. | Longer days give more time for the surface to absorb solar energy; shorter days give less. |
+| **Solar altitude (angle of the Sun’s rays)** | The height of the Sun above the horizon at noon. | Higher Sun → rays strike a smaller surface area → more energy per unit area; lower Sun → rays spread out → less energy per unit area. |
+
+---
+
+## 3. How the tilt creates the four seasons – step by step
+
+1. **",7.75,8.17,10.0,10.0,0.0,7.89,5.927,,False
+Expert Persona,What is the capital of Australia?,"**Answer: The capital of Australia is Canberra.**  
+
+Below is a concise, well‑structured overview that explains *what* Canberra is, *why* it was chosen, and *where* it sits in the broader Australian context—perfect for an intelligent non‑specialist who wants more than just a one‑line fact.
+
+---
+
+## 1. Quick Fact
+| Item | Detail |
+|------|--------|
+| **Capital city** | **Canberra** |
+| **State/territory** | Australian Capital Territory (ACT) |
+| **Population (2023 estimate)** | ~460 000 people |
+| **Founded** | 1913 (officially named the capital in 1911) |
+| **Location** | Inland, about 280 km (≈175 mi) southwest of Sydney and 660 km (≈410 mi) northeast of Melbourne |
+
+---
+
+## 2. Why Canberra, not Sydney or Melbourne?
+
+### 2.1 Historical Background
+- **Colonial rivalry:** In the 19th century the two largest colonies—New South Wales (Sydney) and Victoria (Melbourne)—both wanted the national capital.
+- **Federation (1901):** When the six British colonies united to become the Commonwealth of Australia, a compromise was needed to avoid favouring either city.
+
+### 2.2 The “Compromise” Solution
+- **Constitutional clause:** Section 124 of the Australian Constitution required the capital to be in New South Wales but at least 100 km (≈62 mi) from Sydney.
+- **Selection process:** A federal commission surveyed several sites. The chosen location, the **Molonglo Plains**, was a relatively undeveloped area between Sydney and Melbourne, offering a neutral ground.
+- **Naming:** The name “Canberra” comes from the Indigenous Ngunnawal word *“Kamberra”* meaning “meeting place.”
+
+### 2.3 Planned City
+- **Design competition (1911):** American architect **Walter Burley Griffin** won with a garden‑city plan featuring geometric motifs, lakes, and extensive green space.
+- **Purpose-built capital:** Unlike older cities that grew organically, Canberra was deliberately designed to house the national government, diplomatic missions, and cultural institutions.
+
+---
+
+## 3. Geographic & Demographic Highlights
+
+| Feature | Description |
+|---------|-------------|
+| **Geography** | Situated in a valley on the **Australian Capital Territory** (ACT), surrounded by the **Australian Alps** to the south and the **Great Dividing Range** to the east. |
+| **Climate** | Temperate with four distinct seasons; hot summers (30‑35 °C) and cool winters (often below 0 °C, occasional snow on nearby mountains). |
+| **Population** | While the ACT’s total population is under half a million, the city’s",8.35,8.39,10.0,10.0,0.0,8.1,6.06,,False
+Expert Persona,Explain what an API is.,"## What an API Really Is – A Plain‑English Guide  
+
+### 1. The One‑Sentence Definition  
+**An API (Application Programming Interface) is a set of rules that lets one piece of software talk to another, asking for services or data and getting a predictable answer back.**  
+
+Think of it as a *contract* between two programs: the contract says *what* you can ask for, *how* you must ask, and *what* you’ll receive.
+
+---
+
+### 2. Everyday Analogy – The Restaurant Menu  
+
+| Restaurant world | Software world |
+|------------------|----------------|
+| **Menu** – lists dishes you can order, with descriptions and prices. | **API specification** – lists the operations (endpoints) you can call, with required parameters and what they return. |
+| **Waiter** – takes your order, passes it to the kitchen, brings back the food. | **API server** – receives your request, processes it (often by calling internal code or a database), and returns the result. |
+| **Table number / order number** – tells the kitchen which table the dish belongs to. | **Endpoint URL / request ID** – tells the API which function you want to invoke. |
+| **Bill** – tells you how much you owe. | **Response code / payload** – tells you whether the call succeeded and gives you the data. |
+
+Just as you don’t need to know how the kitchen prepares a steak, an API user doesn’t need to know the internal code that fulfills the request—only the menu (the API docs).
+
+---
+
+### 3. Core Pieces of an API  
+
+| Piece | What It Is | Why It Matters |
+|-------|------------|----------------|
+| **Endpoint (URL)** | The address you send a request to (e.g., `https://api.weather.com/v1/current`). | Tells the system *where* to route your request. |
+| **Method / Verb** | The type of action you want (`GET`, `POST`, `PUT`, `DELETE`, etc.). | Distinguishes “read data” from “create”, “update”, or “remove”. |
+| **Request** | The message you send: method, URL, headers (metadata), and sometimes a body (payload). | Carries the parameters you need (e.g., city name, authentication token). |
+| **Response** | The message you get back: status code (e.g., 200",6.69,7.59,10.0,10.0,0.0,7.45,5.833,,False
+Expert Persona,What is the difference between a list and a tuple in Python?,"**Python’s two most common “ordered collection” types – `list` and `tuple` – look very similar at first glance, but they have distinct characteristics and typical uses. Below is a concise, well‑structured guide that explains the differences, why they matter, and when you’d choose one over the other.**  
+
+---
+
+## 1. The Big Picture
+
+| Feature | `list` | `tuple` |
+|---------|--------|----------|
+| **Mutability** | **Mutable** – you can change, add, or delete items after creation. | **Immutable** – once created, its contents cannot be altered. |
+| **Syntax** | Square brackets: `my_list = [1, 2, 3]` | Parentheses (or just commas): `my_tuple = (1, 2, 3)` or `my_tuple = 1, 2, 3` |
+| **Typical Use** | Collections that will grow/shrink or need in‑place updates (e.g., a shopping cart). | Fixed collections, records, or values that should stay constant (e.g., coordinates, return‑multiple‑values). |
+| **Performance** | Slightly slower for element access; extra overhead for mutating operations. | Faster to create and iterate; lower memory footprint. |
+| **Hashability** | Not hashable → cannot be used as dictionary keys or set elements. | Hashable **iff** all its elements are hashable → can be dict keys or set members. |
+| **Available Methods** | ~30 list‑specific methods (`append`, `extend`, `pop`, `remove`, `sort`, `reverse`, …). | Only a handful (`count`, `index`) plus the generic sequence methods (`len`, `in`, slicing). |
+| **When Python copies** | Often copies the *reference* to the same underlying list; a shallow copy (`list.copy()`) is needed to duplicate. | Since it cannot change, copying is rarely needed; a new tuple is created only when you explicitly build one. |
+
+---
+
+## 2. Why Mutability Matters
+
+### 2.1 Lists – you can **change** them
+
+```python
+>>> colors = ['red', 'green']
+>>> colors.append('blue')      # add an element
+>>> colors[0] = 'yellow'       # modify an existing element
+>>> colors",7.64,7.33,10.0,10.0,0.0,7.61,5.918,,False
+Expert Persona,How does a vaccine work?,"**How a Vaccine Works – A Structured Overview for the Curious Reader**
+
+---
+
+## 1. The Goal of a Vaccine  
+
+A vaccine’s purpose is simple: **teach the body’s immune system to recognise and defeat a specific pathogen (virus, bacterium, or toxin) *without* you having to get sick first.**  
+If the real pathogen ever shows up later, the immune system can respond quickly and efficiently, preventing disease or making it much milder.
+
+---
+
+## 2. A Quick Primer on the Immune System  
+
+| Component | What it does | Why it matters for vaccines |
+|-----------|--------------|-----------------------------|
+| **Innate immunity** (skin, mucus, phagocytes, complement) | Provides an immediate, non‑specific defence. | Gives the first “alarm” that a foreign invader is present. |
+| **Antigen‑presenting cells (APCs)** – dendritic cells, macrophages | Capture bits of a pathogen (antigens) and show them to the adaptive immune system. | The “teacher” that introduces the pathogen’s signature to the immune “students.” |
+| **B cells** | Produce antibodies that bind to specific antigens and neutralise them. | Antibodies are the main “weapons” that block infection. |
+| **T cells** – Helper (CD4⁺) and Cytotoxic (CD8⁺) | Helper T cells coordinate the response; cytotoxic T cells kill infected cells. | Provide additional layers of protection, especially for intracellular pathogens (e.g., viruses). |
+| **Memory cells** (memory B & T cells) | Long‑lived cells that remember the antigen and can mount a rapid response on re‑exposure. | The “saved lesson” that makes vaccination work for years or a lifetime. |
+
+*Analogy*: Think of the immune system as a security force. The innate part is the fence and guard dogs—always on duty. The adaptive part (B/T cells) are the detectives who learn the face of each intruder and keep a photo album (memory) for future reference.
+
+---
+
+## 3. What a Vaccine Actually Contains  
+
+| Vaccine type | What it delivers | How it mimics infection |
+|--------------|------------------|--------------------------|
+| **Live‑attenuated** | A weakened but still replicating version of the pathogen. | Behaves almost like a natural infection, giving a strong, broad immune response. |
+| **Inactivated (killed)** | Whole pathogen that has been chemically or heat‑inactivated. | Cannot replicate, but still presents many antigens. |
+| **Subunit / protein‑based** | Only specific proteins (e.g., spike protein of SARS‑CoV‑2). | Focuses the immune response on the most protective parts. |
+| **Toxoid** | Inactivated toxin produced by a bacterium (e.g., tetanus). | Trains the immune system to neutralise the toxin rather than the bacterium",7.11,7.54,10.0,10.0,0.0,7.54,6.216,,False
+Expert Persona,What is machine learning?,"## Machine Learning – A Plain‑English Overview  
+
+### 1. What the term means  
+**Machine Learning (ML)** is a branch of computer science that gives computers the ability to **learn from data** rather than following only explicit, hand‑written instructions.  
+- **Traditional programming**: you write a rule (“if the email contains the word *free* then mark it as spam”).  
+- **Machine learning**: you show the computer many examples of spam and non‑spam emails, and it **discovers the rule itself**.
+
+In short, ML is **“learning by example.”**  
+
+---
+
+### 2. Why it matters  
+- **Automation of complex tasks** that are hard to describe with precise rules (e.g., recognizing faces, translating languages).  
+- **Adaptability** – models can improve as more data become available.  
+- **Scalability** – the same algorithm can be applied to millions of cases with little extra human effort.
+
+---
+
+### 3. Core Ingredients  
+
+| Ingredient | What it is | Why it matters |
+|------------|------------|----------------|
+| **Data** | Collections of examples (texts, images, sensor readings, etc.) | The raw material from which patterns are extracted. |
+| **Features** | Measurable properties of the data (e.g., pixel intensity, word counts) | The “language” the algorithm uses to see patterns. |
+| **Model** | A mathematical structure (e.g., a set of equations, a network of nodes) that maps features to predictions | The hypothesis that will be tuned to fit the data. |
+| **Algorithm** | The procedure that adjusts the model based on data (e.g., gradient descent) | The “learning engine” that finds the best model. |
+| **Loss / Objective Function** | A numeric score that says how far the model’s predictions are from the true answers | Guides the algorithm toward better performance. |
+| **Training & Evaluation** | Splitting data into a **training set** (to learn) and a **test/validation set** (to check) | Prevents over‑optimistic results and measures real‑world usefulness. |
+
+---
+
+### 4. How the Learning Process Works (Step‑by‑step)
+
+1. **Collect data** – e.g., thousands of labeled pictures of cats and dogs.  
+2. **Pre‑process** – clean the data, extract or engineer features (or let a deep network",7.85,6.28,10.0,10.0,0.0,7.35,6.407,,False
+Expert Persona,What is the boiling point of water at sea level in Celsius?,"**The boiling point of water at sea level is 100 °C (212 °F).**  
+
+Below is a concise, well‑structured explanation that covers why this value is what it is, what “sea level” means, and what can make the boiling point shift.
+
+---
+
+## 1. What “boiling point” means  
+
+- **Definition:** The boiling point is the temperature at which a liquid’s vapor pressure equals the surrounding (ambient) pressure. At this temperature, bubbles of vapor can form throughout the liquid, not just at the surface, and the liquid turns to steam.  
+- **For water:** When the vapor pressure of water reaches the pressure of the air around it, water begins to boil.
+
+---
+
+## 2. Why 100 °C at sea level?  
+
+| Factor | Typical value at sea level | How it sets the boiling point |
+|--------|---------------------------|--------------------------------|
+| **Atmospheric pressure** | **1 atm = 101.325 kPa** (the average pressure exerted by the weight of the air column above sea‑level locations) | At 1 atm the vapor pressure of water equals the surrounding pressure when the water temperature reaches **100 °C**. |
+| **Vapor pressure curve of water** | At 100 °C, water’s vapor pressure = 101.3 kPa | This is a measured physical property; the curve is tabulated in textbooks and standard reference tables. |
+
+Thus, under the standard atmospheric pressure that defines “sea level,” water boils at exactly **100 °C** (to the precision of typical laboratory measurements, ±0.01 °C).
+
+---
+
+## 3. What “sea level” really means  
+
+- **Geodetic sea level** is the average height of the ocean’s surface, used as a reference for altitude.  
+- **Standard atmospheric pressure** (1 atm) is defined as the pressure measured at this reference altitude under calm, dry conditions.  
+- In practice, the actual pressure at any given sea‑level location can vary a few percent due to weather systems (high‑pressure vs. low‑pressure areas), but the **standard** value used for scientific tables is 101.325 kPa.
+
+---
+
+## 4. Factors that can shift the boiling point  
+
+| Factor | Direction of change | Typical magnitude of shift |
+|--------|--------------------|----------------------------|
+| **Altitude** (lower atmospheric pressure) | Boiling point **decreases** | At 2 000 m (≈ 6 560 ft) the pressure is ~80 kPa → water boils around **93 °C**. |
+| **Weather (high‑pressure system)** | Slight **increase** | A pressure of 103 kPa raises the boiling point to ≈ 100.5 °C. |
+| **",9.54,9.17,10.0,10.0,0.0,8.64,5.925,,False
+Expert Persona,What is inflation in economics?,"**Inflation – a clear, organized overview for the curious non‑economist**
+
+---
+
+## 1. What the word “inflation” really means  
+
+| Term | Plain‑English meaning |
+|------|-----------------------|
+| **Inflation** | A sustained rise in the overall price level of goods and services in an economy, meaning that each unit of currency buys less than before. |
+| **Deflation** | The opposite – a sustained fall in the overall price level. |
+| **Disinflation** | A slowdown in the rate at which prices are rising (still positive inflation, but lower than before). |
+
+*Key point:* Inflation is **not** just a single price going up (e.g., the price of coffee). It is a **broad‑based, persistent** increase measured across the whole economy.
+
+---
+
+## 2. How economists measure inflation  
+
+| Measure | What it tracks | Typical use |
+|---------|----------------|-------------|
+| **Consumer Price Index (CPI)** | Prices of a “basket” of goods and services that typical households buy (food, housing, transport, health, etc.). | Most widely quoted figure in the news; used for cost‑of‑living adjustments (wages, pensions). |
+| **Producer Price Index (PPI)** | Prices received by producers for their output (raw materials, intermediate goods). | Early‑warning signal; shows cost pressures before they reach consumers. |
+| **GDP Deflator** | Ratio of nominal GDP (current‑price) to real GDP (constant‑price). | Captures price changes for everything the economy produces, not just consumer items. |
+| **Core inflation** | CPI (or PCE) **excluding** volatile items like food and energy. | Helps policymakers see underlying trend without short‑term noise. |
+
+**How the number is calculated (simplified):**  
+
+1. **Select a basket** of goods/services and assign each a weight based on how much households spend on it.  
+2. **Collect price data** for each item regularly (monthly, quarterly).  
+3. **Compute a weighted average** of price changes → the index.  
+4. **Inflation rate** = (Current index – Previous index) ÷ Previous index × 100 %.
+
+---
+
+## 3. Why does inflation happen? – The main “drivers”
+
+### 3.1 Demand‑pull inflation  
+*When aggregate demand (total spending) outpaces the economy’s ability to supply goods and services.*
+
+- **Booming economy** → consumers and firms spend more → firms raise prices because they can’t keep up with the rush.
+- **Monetary stimulus** (e.g., low interest rates, quantitative easing) can boost demand.
+
+### 3.2 Cost‑push inflation  
+*When production costs rise, firms pass the higher costs onto buyers.*
+
+- **Higher wages** (especially if productivity does not rise proportionally).  
+- **Rising raw‑material prices** (oil, metals, food).  
+- **Supply‑chain disruptions**",6.85,6.4,7.0,10.0,0.0,6.53,6.222,,False
+Expert Persona,What is a SQL primary key?,"## Quick TL;DR  
+A **primary key** is a special column (or set of columns) in a SQL table that **uniquely identifies every row**.  
+* It must contain a value for every row (no NULLs).  
+* Its values must be **unique** – no two rows can have the same primary‑key value.  
+* The database automatically creates an index on the primary key, making look‑ups fast.  
+* Other tables can refer to this key with **foreign keys**, which is how relational databases enforce relationships.
+
+---
+
+## 1. Why a Primary Key Exists  
+
+| Problem | How a Primary Key Helps |
+|---------|--------------------------|
+| **Finding a specific record** (e.g., “give me the order with ID 123”) | The primary key is guaranteed to be unique, so the DB can locate the row instantly via its index. |
+| **Ensuring data isn’t duplicated** (e.g., two customers with the same ID) | The uniqueness rule prevents duplicate rows from being inserted. |
+| **Linking tables together** (e.g., orders belong to customers) | Other tables reference the primary key with foreign‑key constraints, giving the database a way to enforce referential integrity. |
+| **Updating or deleting a single row safely** | Because the key uniquely identifies the row, you can be sure you’re affecting exactly the intended record. |
+
+---
+
+## 2. Core Rules (Constraints)  
+
+| Rule | What It Means |
+|------|----------------|
+| **Uniqueness** | No two rows may share the same primary‑key value. |
+| **Not‑NULL** | Every row must have a value; you cannot leave the primary‑key column empty. |
+| **Immutability (recommended)** | While SQL does not forbid changing a primary‑key value, doing so can break foreign‑key relationships and is generally avoided. |
+| **Single Primary Key per Table** | A table can have only one primary‑key constraint, though that key may consist of multiple columns (a *composite* key). |
+
+---
+
+## 3. Types of Primary Keys  
+
+| Type | Description | Typical",9.66,9.33,10.0,10.0,0.0,8.71,5.806,,False
+Expert Persona,How do airplanes stay in the air?,"**How an Airplane Stays in the Air – A Structured Overview for the Curious Mind**
+
+---
+
+## 1. The Big Picture: Four Forces in Flight  
+
+When an airplane is cruising, four forces act on it at every instant:
+
+| Force | What it does | Where it comes from |
+|-------|--------------|---------------------|
+| **Weight** | Pulls the aircraft straight down toward Earth (gravity). | Mass of the airplane × g (≈ 9.8 m s⁻²). |
+| **Lift** | Pushes the aircraft upward, counter‑acting weight. | Aerodynamic pressure difference over the wings. |
+| **Thrust** | Pulls (or pushes) the aircraft forward through the air. | Engines (propellers, turbofans, turbojets, rockets). |
+| **Drag** | Resists forward motion, pulling the aircraft backward. | Air friction and pressure on the aircraft’s surfaces. |
+
+For steady, level flight the forces balance in pairs:
+
+- **Lift = Weight** (vertical equilibrium)  
+- **Thrust = Drag** (horizontal equilibrium)
+
+If any of these balances change, the airplane climbs, descends, accelerates, or decelerates.
+
+---
+
+## 2. Generating Lift – Why Wings “Rise”
+
+### 2.1. The Wing’s Shape (Airfoil)
+
+A typical wing cross‑section (an *airfoil*) is **asymmetric**:
+
+- The **upper surface** is curved and longer.
+- The **lower surface** is flatter and shorter.
+- The wing is **tilted** a little relative to the oncoming airflow (the *angle of attack*).
+
+### 2.2. Two Complementary Explanations
+
+| Explanation | Core Idea | How it creates a pressure difference |
+|-------------|-----------|---------------------------------------|
+| **Bernoulli‑type (pressure‑velocity) view** | Faster airflow → lower pressure. | Air that follows the longer, curved upper surface must travel faster to “meet up” with the slower air under the wing, so the pressure on top drops. The higher pressure below pushes the wing up. |
+| **Newton’s third‑law (action‑reaction) view** | Air is deflected downward → wing gets an upward push. | The wing’s shape forces air to change direction (downward). By Newton’s 3rd law, the air exerts an equal and opposite upward force on the wing. |
+
+Both are true; they describe the same phenomenon from different angles. In real flight the flow is a mix of pressure‑gradient forces (Bernoulli) and momentum change (Newton).
+
+### 2.3. Key Parameters that Control Lift
+
+1. **Airspeed (V)** – Lift ∝ V². Double the speed and lift quadruples (all else equal).  
+2. **Wing Area (S)**",7.15,7.91,10.0,10.0,0.0,7.66,7.038,,False
+Expert Persona,What is the greenhouse effect?,"**The Greenhouse Effect – A Clear, Structured Overview for the Curious Reader**
+
+---
+
+## 1. The Big Picture
+
+- **What it is:** The greenhouse effect is a natural physical process that keeps Earth’s surface warm enough for liquid water—and therefore life as we know it—to exist.
+- **Why it matters:** It determines the planet’s climate. When the effect is altered (by natural changes or human activities), the climate changes too, leading to warming or cooling trends.
+
+---
+
+## 2. How It Works – Step by Step
+
+| Step | What Happens | Why It Matters |
+|------|--------------|----------------|
+| **1. Sunlight reaches Earth** | Most of the Sun’s energy arrives as short‑wave radiation (visible light and near‑infrared). | This energy is the primary heat source for the planet. |
+| **2. Surface absorbs and re‑emits** | Land, oceans, and ice absorb the short‑wave radiation, warming up. They then emit energy back toward space as long‑wave infrared (IR) radiation. | The Earth would quickly cool to ~‑18 °C (0 °F) if this IR escaped unimpeded. |
+| **3. Greenhouse gases (GHGs) absorb IR** | Certain atmospheric gases—water vapor (H₂O), carbon dioxide (CO₂), methane (CH₄), nitrous oxide (N₂O), and others—have molecular structures that let them absorb infrared photons. | Absorption traps heat in the lower atmosphere. |
+| **4. Re‑radiation in all directions** | After absorbing IR, GHG molecules re‑emit radiation isotropically (in every direction). Some goes back down to the surface, some goes upward. | The downward component adds extra heat to the surface and lower atmosphere. |
+| **5. New equilibrium** | The system settles at a higher temperature where the outgoing IR (to space) balances the incoming solar energy again. | This higher temperature is what we experience as the “greenhouse‑warmed” climate. |
+
+**Analogy:** Think of a car parked in the sun with its windows closed. Sunlight (short‑wave) heats the interior, and the warm interior tries to radiate heat outward. The glass (the “greenhouse”) lets sunlight in but blocks much of the outgoing infrared, so the car gets hotter than the outside air. The atmosphere works similarly, but with gases instead of glass.
+
+---
+
+## 3. The Main Greenhouse Gases
+
+| Gas | Why it’s a greenhouse gas | Typical atmospheric concentration (2020) | Main sources |
+|-----|---------------------------|------------------------------------------|--------------|
+| **Water vapor (H₂O)** | Strong IR absorber; its concentration varies with temperature. | ~1–4 % (varies regionally",7.93,7.59,10.0,10.0,0.0,7.76,5.299,,False
+Expert Persona,What does DNS do on the internet?,"## DNS in a nutshell  
+**DNS = Domain Name System** – the “phone‑book” of the Internet.  
+It lets us use easy‑to‑remember names like **www.google.com** instead of the numeric IP addresses (e.g., 172.217.14.206) that computers actually use to talk to each other.
+
+---
+
+## 1. Why we need DNS  
+
+| Human‑friendly name | What the network needs |
+|---------------------|------------------------|
+| `example.com`       | `93.184.216.34` (IPv4) or `2606:2800:220:1:248:1893:25c8:1946` (IPv6) |
+| `mail.google.com`   | IP of the mail server (found via an MX record) |
+| `my‑router.local`   | IP of a device on a home LAN (found via mDNS/LLMNR) |
+
+Without DNS every user would have to memorize long strings of numbers for every website, service, or device they want to reach.
+
+---
+
+## 2. How DNS works – the resolution process  
+
+### 2.1 The basic steps (simplified)
+
+1. **You type a URL** → your computer (the *resolver*) needs the IP address.
+2. **Cache check** – the resolver first looks in its own cache (and sometimes the OS cache). If it finds a recent answer, it’s used immediately.
+3. **Recursive query to a DNS server** – if not cached, the resolver asks a *recursive* DNS server (often provided by your ISP or a public service like Google 8.8.8.8).  
+   - The recursive server does the heavy lifting: it contacts other DNS servers until it finds the answer, then returns it to you.
+4. **Iterative queries behind the scenes** – the recursive server follows the DNS hierarchy:
+   - **Root servers** (`.`) tell it which *TLD* (top‑level domain) servers to ask (e.g., `.com`).
+   - **TLD servers** (e.g., `a.gtld‑servers.net` for `.com`) point to the **authoritative** servers for `example.com`.
+   - **Authoritative servers** finally return the **A** (IPv4) or **AAAA",7.69,6.61,10.0,10.0,0.0,7.41,6.115,,False
+Expert Persona,Why do we need sleep?,"**Why Do We Need Sleep?**  
+*A concise, well‑organized overview for an intelligent non‑specialist*
+
+---
+
+## 1. The Big Picture – What Sleep Is
+
+| Aspect | What It Looks Like | Why It Matters |
+|--------|-------------------|----------------|
+| **Behavioral state** | A reversible, largely unconscious period lasting ~7‑9 h in adults. | Allows the brain and body to run “maintenance programs” that cannot be performed while we are awake. |
+| **Physiological signature** | Distinct brain‑wave patterns (NREM slow waves, REM bursts), reduced muscle tone, altered hormone release, lowered body temperature. | These patterns coordinate the many processes listed below. |
+
+Think of sleep as the **night‑time “software update”** for a computer: the hardware (our body) stays on, but the operating system (the brain) shuts down many user‑visible functions so it can install patches, clear caches, and reorganize files.
+
+---
+
+## 2. Core Functions of Sleep – What Happens When We Close Our Eyes
+
+### 2.1. Brain‑Level Benefits  
+
+| Function | How Sleep Helps | Evidence |
+|----------|----------------|----------|
+| **Memory consolidation** | New experiences are “re‑played” and transferred from short‑term (hippocampus) to long‑term storage (cortex). NREM slow‑wave sleep stabilises declarative facts; REM sleep integrates emotional and procedural memories. | Sleep‑deprived participants show poorer recall of word lists, motor‑skill learning, and emotional regulation. |
+| **Synaptic homeostasis** | During wakefulness synapses (connections) are strengthened; sleep scales them back, keeping overall network activity balanced and saving energy. | The “Synaptic Homeostasis Hypothesis” (Tononi & Cirelli, 2003) is supported by measurements of synaptic protein levels that drop after sleep. |
+| **Brain‑glymphatic clearance** | A specialized fluid system flushes metabolic waste (e.g., β‑amyloid, tau) from the inter‑cellular space. This flow is 10‑20 × faster during deep NREM sleep. | Mouse imaging (Xie et al., 2013) shows a dramatic increase in CSF influx during slow‑wave sleep; human PET studies link poor sleep to higher amyloid burden. |
+| **Emotional regulation** | REM sleep dampens the amygdala’s reactivity, helping us keep strong emotions in check. | fMRI studies reveal reduced amygdala response after a night of REM‑rich sleep. |
+
+### 2.2. Body‑Level Benefits  
+
+| Function | How Sleep Helps | Evidence |
+|----------|----------------|----------|
+| **Metabolic reset** | Hormones that control appetite (leptin ↑, ghrelin ↓) and glucose metabolism (insulin sensitivity ↑) are optimised. | Short‑",8.82,6.64,10.0,10.0,0.0,7.7,6.157,,False
+Structured Format,What is photosynthesis?,"Summary: Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical energy stored in glucose.  
+Details: It occurs in chloroplasts where chlorophyll captures sunlight, driving the splitting of water molecules and releasing oxygen. The resulting electrons and protons power the Calvin cycle, which fixes carbon dioxide into glucose. Overall, the reaction can be written as 6 CO₂ + 6 H₂O + light energy → C₆H₁₂O₆ + 6 O₂.  
+Example: A sunflower leaf uses photosynthesis to turn sunlight, water, and carbon dioxide into sugars and oxygen.",8.21,9.64,10.0,9.14,6.54,8.97,5.391,,False
+Structured Format,Why is the sky blue?,"Summary: The sky appears blue because atmospheric molecules scatter shorter (blue) wavelengths of sunlight more than longer (red) wavelengths.  
+Details: Sunlight contains all colors, but when it passes through Earth's atmosphere, Rayleigh scattering by gas molecules preferentially redirects the shorter blue wavelengths in all directions. This scattered blue light reaches our eyes from every part of the sky, giving it a blue hue. At sunrise or sunset, the longer path through the atmosphere scatters away more blue, allowing reds and oranges to dominate.  
+Example: On a clear midday, looking up you see a bright blue sky due to this scattering.",9.82,9.15,10.0,9.92,5.05,9.19,3.047,,False
+Structured Format,What causes the seasons on Earth?,"Summary: The tilt of Earth's axis relative to its orbital plane causes the seasons.  
+Details: As Earth orbits the Sun, its 23.5° axial tilt makes each hemisphere receive different amounts of sunlight at different times of the year. When a hemisphere tilts toward the Sun, it gets longer days and more direct solar energy, producing summer; when it tilts away, days are shorter and sunlight is less direct, producing winter. The opposite season occurs simultaneously in the other hemisphere.  
+Example: In June, the Northern Hemisphere experiences summer while the Southern Hemisphere experiences winter.",7.51,8.24,10.0,9.69,6.59,8.46,4.027,,False
+Structured Format,What is the capital of Australia?,"Summary: The capital of Australia is Canberra.  
+Details: Canberra was chosen in 1908 as a compromise between the rival cities of Sydney and Melbourne. It is situated in the Australian Capital Territory and serves as the seat of the federal government. The city houses Parliament House, the High Court, and numerous national museums.  
+Example: A tourist flies into Sydney and then drives to Canberra to visit Parliament House.",8.21,8.78,10.0,9.8,5.38,8.69,3.362,,False
+Structured Format,Explain what an API is.,"Summary: An API (Application Programming Interface) is a set of rules and protocols that lets different software applications communicate and use each other's functionality.  
+Details: It specifies how requests should be formatted, how data is exchanged, and what responses look like, allowing developers to access services without seeing their internal code. APIs can be web‑based, library‑based, or operating‑system level, often using standards like HTTP, JSON, or XML. By abstracting complex operations, APIs enable modular, reusable, and easily integrated software components.  
+Example: A mobile app sends an HTTP GET request to ""https://api.weather.com/current?city=Paris"" to retrieve the current temperature via the weather service’s API.",6.25,7.92,10.0,8.27,6.08,7.79,3.304,,False
+Structured Format,What is the difference between a list and a tuple in Python?,"Summary: A list is mutable, allowing modifications after creation, whereas a tuple is immutable and cannot be changed once defined.  
+Details: Lists are defined with square brackets [] and support operations like append, remove, and item assignment; tuples use parentheses () and provide read‑only access to their elements. Because tuples are immutable, they can be used as keys in dictionaries and generally have slightly faster access. Choose lists when you need a collection that changes over time, and tuples when the data should remain constant.  
+Example: 
+```python
+my_list = [1, 2, 3]
+my_list.append(4)   # works
+
+my_tuple = (1, 2, 3)
+# my_tuple.append(4)  # raises AttributeError
+```",7.19,8.56,10.0,10.0,6.03,8.47,3.254,,False
+Structured Format,How does a vaccine work?,"Summary: A vaccine trains the immune system to recognize and fight a specific pathogen without causing disease.  
+Details: It contains harmless parts or weakened forms of the pathogen that stimulate the body’s immune response. The immune system then produces antibodies and memory cells that can quickly respond if the real pathogen is encountered later. This preparation provides protection by preventing infection or reducing its severity.  
+Example: The measles vaccine introduces an inactivated measles virus, prompting the body to build immunity against future measles exposure.",4.52,7.33,10.0,8.23,8.03,7.37,3.36,,False
+Structured Format,What is machine learning?,"Summary: Machine learning is a field of AI that enables computers to learn patterns from data and make decisions without explicit programming.  
+Details: It involves algorithms that build statistical models from training data, allowing systems to improve performance on tasks over time. These models can be supervised, unsupervised, or reinforcement-based, each suited to different types of problems. By iteratively adjusting parameters, the system generalizes from examples to unseen data.  
+Example: A spam filter that learns to classify emails as spam or not based on features extracted from previously labeled messages.",6.7,6.12,10.0,8.21,5.84,7.33,3.36,,False
+Structured Format,What is the boiling point of water at sea level in Celsius?,"Summary: The boiling point of water at sea level is 100 °C.  
+Details: At standard atmospheric pressure (1 atm or 101.3 kPa), water changes from liquid to vapor at 100 °C. This temperature can shift with changes in altitude or pressure—higher elevations lower the boiling point. The 100 °C reference is widely used in cooking and scientific measurements.  
+Example: A pot of water on a stove at sea level begins to boil when it reaches 100 °C.",9.27,8.77,10.0,9.81,0.0,8.42,3.256,,False
+Structured Format,What is inflation in economics?,"Summary: Inflation is the general rise in prices of goods and services over time, reducing the purchasing power of money.  
+Details: It is measured by indices such as the Consumer Price Index (CPI) that track changes in a basket of typical consumer purchases. Inflation can be caused by demand outpacing supply, rising production costs, or expansionary monetary policy. Moderate inflation is often seen as normal in a growing economy, while high inflation can erode savings and destabilize markets.  
+Example: If a loaf of bread costs $2 today and $2.10 a year later, the 5% price increase reflects inflation.",7.62,8.79,10.0,9.26,5.75,8.51,2.748,,False
+Structured Format,What is a SQL primary key?,"Summary: A primary key uniquely identifies each row in a database table.  
+Details: It must contain unique, non‑NULL values and can be composed of one or multiple columns. Only one primary key is allowed per table, and it is commonly indexed to improve query performance. It also serves as the target for foreign key references in related tables.  
+Example: `CREATE TABLE Users (UserID INT PRIMARY KEY, Name VARCHAR(50));`",9.56,9.34,10.0,9.73,7.78,9.43,2.32,,False
+Structured Format,How do airplanes stay in the air?,"Summary: Airplanes stay aloft by generating lift with their wings, which creates an upward pressure difference as air moves faster over the curved top surface than the bottom.  
+Details: The wing’s airfoil shape causes lower pressure above and higher pressure below, producing lift; engines provide thrust to keep air flowing over the wings; the aircraft’s weight is balanced by this lift, while drag is balanced by thrust, allowing steady flight.  
+Example: A Cessna 172’s wings generate sufficient lift at around 55 knots, keeping the plane airborne as its engine supplies forward thrust.",7.89,8.74,10.0,8.72,7.25,8.63,3.256,,False
+Structured Format,What is the greenhouse effect?,"Summary: The greenhouse effect is the process by which certain atmospheric gases trap heat, warming Earth’s surface.  
+Details: Sunlight reaches the planet and warms the ground, which then emits infrared radiation. Greenhouse gases such as carbon dioxide, methane, and water vapor absorb and re‑emit this infrared energy, keeping some of it from escaping to space. This trapped heat raises global temperatures, and human activities have increased the concentration of these gases, strengthening the effect.  
+Example: Burning fossil fuels adds extra CO₂, causing the atmosphere to retain more heat and leading to higher average temperatures.",8.3,8.43,10.0,9.42,7.72,8.79,3.357,,False
+Structured Format,What does DNS do on the internet?,"Summary: DNS translates human‑readable domain names into IP addresses so computers can locate each other on the internet.  
+Details: When you type a website address, your device queries a DNS resolver, which looks up the corresponding IP address in a distributed database of name servers. This process happens quickly and transparently, allowing users to use memorable names instead of numeric addresses. DNS also supports features like load balancing and aliasing through records such as CNAME and MX.  
+Example: Typing “www.example.com” in a browser triggers DNS to resolve it to an IP like “93.184.216.34”.",7.79,8.23,10.0,9.79,5.19,8.4,3.052,,False
+Structured Format,Why do we need sleep?,"Summary: Sleep is essential for physical restoration, brain function, and overall health.  
+Details: During sleep, the body repairs tissues, releases growth hormones, and strengthens the immune system. The brain consolidates memories, clears metabolic waste, and regulates emotions. Insufficient sleep impairs cognition, metabolism, and increases disease risk.  
+Example: After pulling an all‑night study session, a student feels foggy and struggles to recall information until they get a full night’s sleep.",6.73,4.85,7.0,8.95,5.82,6.46,2.026,,False

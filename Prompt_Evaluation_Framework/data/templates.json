@@ -1,0 +1,42 @@
+{
+  "templates": [
+    {
+      "name": "Basic Direct",
+      "template": "{{question}}",
+      "description": "Plain question with no extra guidance (baseline).",
+      "system_prompt": "You are a helpful assistant.",
+      "defaults": {}
+    },
+    {
+      "name": "Concise Answer",
+      "template": "Answer the following question in one or two sentences, with no filler.\n\nQuestion: {{question}}",
+      "description": "Asks for a brief, to-the-point answer.",
+      "system_prompt": "You are a precise assistant who answers briefly.",
+      "defaults": {}
+    },
+    {
+      "name": "Step-by-Step Explainer",
+      "template": "Explain the answer to the question below step by step in clear, numbered points.\n\nQuestion: {{question}}",
+      "description": "Encourages structured, step-by-step explanations.",
+      "system_prompt": "You are a patient teacher.",
+      "defaults": {}
+    },
+    {
+      "name": "Expert Persona",
+      "template": "Answer for {{audience}}. Be thorough but well organised.\n\nQuestion: {{question}}",
+      "description": "Role-play prompt with a configurable expert role and audience.",
+      "system_prompt": "You are {{role}}. Be accurate and say so when you are unsure.",
+      "defaults": {
+        "role": "a senior subject-matter expert",
+        "audience": "an intelligent non-specialist"
+      }
+    },
+    {
+      "name": "Structured Format",
+      "template": "Question: {{question}}\n\nRespond using exactly this format:\nSummary: <one sentence>\nDetails: <2-4 sentences>\nExample: <one short example>",
+      "description": "Requests a fixed answer structure: summary, details, example.",
+      "system_prompt": "You are a helpful assistant that follows output formats exactly.",
+      "defaults": {}
+    }
+  ]
+}
