@@ -171,12 +171,7 @@ All scores are 0–10. The overall score is the weighted mean of the *applicable
 | Conciseness | Length vs. the reference (or a word budget) minus penalties for filler phrases and repetition |
 | LLM Judge (optional) | A Groq model rates the answer 0–10 against a fixed rubric; unavailable in Mock Mode |
 
-### ⚠️ Heuristic scoring is not fact-checking
 
-These metrics are text statistics. **They do not verify facts.** "Accuracy" only measures how closely a response resembles
-the reference answer: a wrong answer that reuses the reference's wording can score well, and a correct answer phrased
-differently can score poorly. Use the scores to compare prompts *relative to each other*, and add human review or the LLM
-judge for important decisions. The same disclaimer is printed in the PDF methodology section.
 
 ### Extending with your own metric (e.g. another judge)
 
@@ -200,7 +195,7 @@ not produced by a language model** – they exist to exercise the whole pipeline
 
 ## 15. Limitations and future improvements
 
-- Heuristic metrics cannot detect factual errors, contradictions or hallucinations (see above).
+- 
 - Mock Mode is a simulation; its scores say nothing about real model quality.
 - Evaluation runs sequentially (simple and rate-limit friendly); concurrency would speed up large runs.
 - English-oriented tokenisation and readability formulas.
